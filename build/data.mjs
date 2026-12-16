@@ -193,12 +193,13 @@ export const nav = [
 ];
 
 /* Enquiry-form option for each service page, so a service page's CTA
-   (/contact?service=<slug>) arrives with the right choice selected, and
+   (/contact#service=<slug>) arrives with the right choice selected, and
    analytics can tell AI enquiries from website enquiries. Matched on the
    option text, so options edited in the admin keep working. */
 export const interestSlug = (label) => {
   const l = String(label).toLowerCase();
   return /agent/.test(l) ? 'ai-agent-development'
+    : /workflow/.test(l) ? 'workflow-automation'
     : /consult|strategy|integration/.test(l) ? 'ai-consulting'
     : /web|site/.test(l) ? 'web-development'
     : /automat/.test(l) ? 'ai-automation'

@@ -1,10 +1,10 @@
 {
   "hero": {
     "headline": [
-      "Your Business, Running on AI.",
-      "{Your Team, Back on What Matters.}"
+      "AI Automation and AI Agents",
+      "{for Your Business.}"
     ],
-    "intro": "We build AI agents that answer and call every enquiry, automations that follow up and move your data, and websites that bring in the work. You get the hours back. Your customers get a faster reply.",
+    "intro": "We build AI agents that answer calls and book appointments, workflow automations that keep your CRM up to date, and websites that bring in enquiries.",
     "primaryButton": "See What AI Can Do for You",
     "secondaryButton": "Tell Us What’s Slowing You"
   },

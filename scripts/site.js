@@ -16,10 +16,10 @@
      separate AI enquiries (the primary goal) from website enquiries. */
   var categoryOf = function (slug) {
     if (!slug) return 'general';
-    return slug === 'web-development' ? 'web' : /^(ai-|workflow-)/.test(slug) ? 'ai' : 'general';
+    return slug === 'web-development' ? 'web' : /^(ai-|workflow-|whatsapp-ai-|crm-automation$|appointment-booking-automation$)/.test(slug) ? 'ai' : 'general';
   };
   var slugIn = function (href) {
-    var m = String(href).match(/\/services\/([a-z-]+)/) || String(href).match(/[?&]service=([a-z-]+)/);
+    var m = String(href).match(/\/services\/([a-z-]+)/) || String(href).match(/[#?&]service=([a-z-]+)/);
     return m ? m[1] : '';
   };
   var pageService = slugIn(location.pathname);
@@ -484,12 +484,9 @@
   var openedAt = Date.now();
   var mail = window.OSTENDIC_EMAIL || 'harsh@ostendic.com';
 
-  /* a service page's CTA links to /contact?service=<slug>: preselect the
-     matching "Service interest" option (workflow automation counts as AI
-     automation) */
-  var wanted = (location.search.match(/[?&]service=([a-z-]+)/) || [])[1];
+  /* Service selection is local to the form. Keep old query links working. */
+  var wanted = slugIn(location.hash) || slugIn(location.search);
   if (wanted) {
-    if (wanted === 'workflow-automation') wanted = 'ai-automation';
     Array.prototype.some.call(form.help.options, function (o) {
       if (o.getAttribute('data-svc') === wanted) { o.selected = true; return true; }
       return false;

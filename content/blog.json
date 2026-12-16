@@ -367,7 +367,7 @@
       "excerpt": "A plain explanation with a step-by-step example: what the AI part does, what plain automation does, and where a person stays in charge.",
       "draft": false,
       "publishedAt": "2026-11-24",
-      "updatedAt": "",
+      "updatedAt": "2026-12-16",
       "author": "Harsh Dubey",
       "toc": true,
       "featuredImage": {
@@ -454,6 +454,26 @@
         },
         {
           "type": "h2",
+          "html": "Workflow automation, AI automation or an AI agent?"
+        },
+        {
+          "type": "p",
+          "html": "Imagine you run a repair business. Three customers want a visit on Friday. The way they ask changes what you need to build."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<b>A customer picks a slot on a form.</b> Use <a href=\"/services/workflow-automation\">workflow automation</a> to check the slot, create a job and send confirmation. If the same form arrives twice, use its submission ID to avoid creating a second job.",
+            "<b>A customer emails a photo and a description.</b> Use <a href=\"/services/ai-automation\">AI automation</a> to identify the appliance, summarise the fault and draft a reply. If the model number is missing, leave that field blank and ask for it.",
+            "<b>A customer calls to change a booking.</b> A <a href=\"/services/ai-agent-development\">voice AI agent</a> can verify the booking, check available times and ask which one works. It should confirm the replacement before releasing the original slot."
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Start with the simplest version that handles your common requests. To test it, replay a week of anonymised enquiries against a test calendar. Count duplicate jobs, wrong dates and cases that needed a person. Compare the time spent correcting errors with the time saved on data entry."
+        },
+        {
+          "type": "h2",
           "html": "What it doesn’t do"
         },
         {
@@ -519,7 +539,7 @@
         },
         {
           "type": "button",
-          "label": "See what we can automate for you",
+          "label": "Explore AI automation services",
           "href": "/services/ai-automation"
         }
       ],
@@ -538,14 +558,282 @@
         }
       ],
       "seo": {
-        "title": "What an AI Workflow Actually Does: a Plain Example for Businesses",
-        "description": "A plain-English explanation of AI workflows for businesses, with a step-by-step enquiry example, good first tasks to automate, and where people stay in control.",
+        "title": "What Is an AI Workflow? A Lead Follow-Up Example",
+        "description": "Follow a customer enquiry from form to CRM. Learn when to use workflow automation, when AI helps and when an AI agent can handle the next step.",
         "focusKeyword": "AI workflow for business",
         "canonical": "",
         "noindex": false,
         "ogTitle": "",
         "ogDescription": "",
         "ogImage": "media/stock/og-blog-workflow.jpg"
+      }
+    },
+    {
+      "title": "AI automation builder or agency? How to choose",
+      "slug": "ai-automation-builder-or-agency",
+      "category": "AI workflows",
+      "tags": [
+        "AI automations",
+        "CRM automation",
+        "Buying guide"
+      ],
+      "excerpt": "Compare building your own CRM workflow with hiring an AI automation agency. Test duplicate leads, estimate upkeep and decide who handles failures.",
+      "draft": false,
+      "publishedAt": "2026-12-16",
+      "updatedAt": "",
+      "author": "Ostendic",
+      "toc": true,
+      "featuredImage": {
+        "src": "",
+        "alt": ""
+      },
+      "body": [
+        {
+          "type": "p",
+          "html": "If your sales team copies five fields from a form into a CRM, check your form settings first. A built-in integration might solve the whole problem."
+        },
+        {
+          "type": "p",
+          "html": "Now imagine a customer emails, “We still need the quote for Pune, but please send it to our new office manager.” Someone needs to find the open deal, check who can receive the quote and decide what to change. That’s where the choice of an AI automation builder or an agency gets interesting."
+        },
+        {
+          "type": "h2",
+          "html": "What can you build yourself?"
+        },
+        {
+          "type": "p",
+          "html": "An AI automation builder lets you connect steps such as reading an email, extracting a request and creating a task. Start with a draft that a salesperson can review. Give it three fields to fill in for the email above."
+        },
+        {
+          "type": "h3",
+          "html": "What a useful draft looks like"
+        },
+        {
+          "type": "p",
+          "html": "<b>Request</b> Send an existing quote to a different recipient."
+        },
+        {
+          "type": "p",
+          "html": "<b>Missing information</b> The new recipient’s verified email and permission to share the quote."
+        },
+        {
+          "type": "p",
+          "html": "<b>Next action</b> Ask the account owner to confirm the details. Leave the original contact and deal unchanged."
+        },
+        {
+          "type": "p",
+          "html": "If the same request always comes through a form with verified fields, ordinary <a href=\"/services/workflow-automation\">CRM workflow automation</a> can route it using rules. Save the AI step for messages that need interpretation."
+        },
+        {
+          "type": "h2",
+          "html": "Run three tests before you pay for a build"
+        },
+        {
+          "type": "p",
+          "html": "Use sample records in a test account. Try these yourself or ask an agency to show you what happens during a demo."
+        },
+        {
+          "type": "h3",
+          "html": "Send the same email twice"
+        },
+        {
+          "type": "p",
+          "html": "You should see one task against the deal. Ask how the system recognises a retry and how a new message in the same thread gets through."
+        },
+        {
+          "type": "h3",
+          "html": "Give two deals the same company name"
+        },
+        {
+          "type": "p",
+          "html": "A good result is a request for a person to choose the right deal. Check that neither record changed while the system waited."
+        },
+        {
+          "type": "h3",
+          "html": "Disconnect the CRM"
+        },
+        {
+          "type": "p",
+          "html": "Find out who gets the alert, where the pending request sits and how to replay it after reconnecting. Repeat the first test after recovery."
+        },
+        {
+          "type": "h2",
+          "html": "What will the workflow cost to own?"
+        },
+        {
+          "type": "p",
+          "html": "Compare both options over the same period. Include setup, subscriptions, usage charges, staff time spent reviewing outputs and time spent fixing failed runs. Ask which costs the quote covers."
+        },
+        {
+          "type": "p",
+          "html": "Suppose 300 enquiries a month take four minutes each. That’s 20 hours of work. If reviewing each draft takes one minute, five hours remain. Allow another three hours for upkeep and the illustrative saving falls to 12 hours a month. Use your own timings before deciding what that capacity is worth."
+        },
+        {
+          "type": "h2",
+          "html": "When should you hire an AI automation agency?"
+        },
+        {
+          "type": "p",
+          "html": "Build it yourself if someone on your team can run those tests, fix a failed connection and keep the rules up to date. Consider hiring help when mistakes affect several systems, permissions differ by account or nobody owns recovery."
+        },
+        {
+          "type": "p",
+          "html": "Ask for the workflow in an account you control, written recovery steps and a handover where your team runs a failed job again. For a scoped quote, bring a sample request, your expected output and one case that should always stop for review."
+        },
+        {
+          "type": "button",
+          "label": "Discuss a custom AI automation",
+          "href": "/services/ai-automation"
+        }
+      ],
+      "faq": [],
+      "seo": {
+        "title": "AI automation builder or agency? How to choose",
+        "description": "Compare building your own CRM workflow with hiring an AI automation agency. Test duplicate leads, estimate upkeep and decide who handles failures.",
+        "focusKeyword": "AI automation builder",
+        "canonical": "",
+        "noindex": false,
+        "ogTitle": "",
+        "ogDescription": "",
+        "ogImage": ""
+      }
+    },
+    {
+      "title": "AI agents for appointment booking: chat or voice?",
+      "slug": "ai-agents-for-appointment-booking",
+      "category": "AI workflows",
+      "tags": [
+        "AI agents",
+        "Voice agents",
+        "Appointment booking"
+      ],
+      "excerpt": "Compare chat and voice agents for appointment booking. Use five demo scenarios to test calendar conflicts, rescheduling and handoffs before you hire.",
+      "draft": false,
+      "publishedAt": "2026-12-16",
+      "updatedAt": "",
+      "author": "Ostendic",
+      "toc": true,
+      "featuredImage": {
+        "src": "",
+        "alt": ""
+      },
+      "body": [
+        {
+          "type": "p",
+          "html": "“Can you move Friday’s appointment to Monday afternoon? Keep Friday if there’s nothing after three.”"
+        },
+        {
+          "type": "p",
+          "html": "Give that request to anyone selling you an AI booking agent. Ask them to show you the calendar afterwards. If Friday disappears before Monday is confirmed, you’ve found a problem a polished demo can hide."
+        },
+        {
+          "type": "h2",
+          "html": "Do you need an AI agent at all?"
+        },
+        {
+          "type": "p",
+          "html": "If customers already know which service they need and can pick from available times, a booking link and <a href=\"/services/workflow-automation\">automated reminders</a> may be enough. An agent earns its place when a customer needs to ask questions or negotiate a time across several messages."
+        },
+        {
+          "type": "h2",
+          "html": "Should you start with a chat agent or a voice agent?"
+        },
+        {
+          "type": "p",
+          "html": "If callers mostly need an answer or a callback, start with an <a href=\"/services/ai-receptionist\">AI receptionist</a>. If customers need to reserve or change a slot, look at <a href=\"/services/appointment-booking-automation\">appointment booking automation</a> and test the calendar connection first."
+        },
+        {
+          "type": "h3",
+          "html": "Start with chat when details matter"
+        },
+        {
+          "type": "p",
+          "html": "A repair customer might need to share a model number, check a postcode or review a list of time slots. Chat gives them a written record and a chance to correct details before confirming. Check whether your chosen channel supports the attachments you need."
+        },
+        {
+          "type": "h3",
+          "html": "Start with voice when calls go unanswered"
+        },
+        {
+          "type": "p",
+          "html": "Look at the last week of missed calls. How many were booking requests? If most callers wanted updates on existing jobs, a booking agent will leave the larger problem unsolved. For bookings, ask the voice agent to read back the day, date, time and location before committing."
+        },
+        {
+          "type": "h2",
+          "html": "Five tests for an AI agent development company"
+        },
+        {
+          "type": "p",
+          "html": "Ask the developer to use a test calendar. Compare the conversation, calendar entry and customer confirmation after each run."
+        },
+        {
+          "type": "h3",
+          "html": "1. The requested slot is gone"
+        },
+        {
+          "type": "p",
+          "html": "Book the proposed time in another window before accepting it. The agent should check availability again and offer alternatives. The first customer keeps the slot."
+        },
+        {
+          "type": "h3",
+          "html": "2. The customer changes their mind"
+        },
+        {
+          "type": "p",
+          "html": "Try the Friday request above with only a Monday morning slot available. Friday should stay booked. Repeat with a late slot and confirm that only one appointment remains after the move."
+        },
+        {
+          "type": "h3",
+          "html": "3. The date is ambiguous"
+        },
+        {
+          "type": "p",
+          "html": "Say “next Friday” near the end of the week. Listen for a specific date and, for remote appointments, a time zone. Correct the agent once and check the final confirmation."
+        },
+        {
+          "type": "h3",
+          "html": "4. The calendar stops responding"
+        },
+        {
+          "type": "p",
+          "html": "Ask the developer to simulate a timeout after the calendar receives a booking. The agent should check whether it went through before trying again. The customer needs a clear pending status until someone verifies the result."
+        },
+        {
+          "type": "h3",
+          "html": "5. A caller asks for someone else’s details"
+        },
+        {
+          "type": "p",
+          "html": "The agent should follow your identity checks before discussing a booking. Ask to speak to a person and check what the staff member receives. They need the unresolved request and a safe way to follow up."
+        },
+        {
+          "type": "h2",
+          "html": "How to judge a pilot"
+        },
+        {
+          "type": "p",
+          "html": "Start with one appointment type and one channel. Count eligible requests, correct bookings, duplicate entries, corrections and cases waiting for staff. Compare them with a similar period before the pilot. Review a sample of abandoned conversations too, since those customers may never appear in the calendar."
+        },
+        {
+          "type": "p",
+          "html": "Before requesting a proposal, write down which bookings the agent can change, which need approval and who takes over outside working hours. Bring one example where the right response is to leave the calendar alone."
+        },
+        {
+          "type": "button",
+          "label": "Explore chat and voice AI agents",
+          "href": "/services/ai-agent-development"
+        }
+      ],
+      "faq": [],
+      "seo": {
+        "title": "AI agents for appointment booking: chat or voice?",
+        "description": "Compare chat and voice agents for appointment booking. Use five demo scenarios to test calendar conflicts, rescheduling and handoffs before you hire.",
+        "focusKeyword": "AI agents for appointment booking",
+        "canonical": "",
+        "noindex": false,
+        "ogTitle": "",
+        "ogDescription": "",
+        "ogImage": ""
       }
     }
   ]

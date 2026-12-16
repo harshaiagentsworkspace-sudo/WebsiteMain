@@ -14,6 +14,7 @@ assets/Animate_swirling_sky_vortex_*.mp4
 
 # admin panel local data (enquiries, activity log, history snapshots)
 .data/
+assets/internal_all.csv
 
 # Separate app (own dependencies and build output), not part of this site
 form-studio/

@@ -1,8 +1,8 @@
 {
   "seo": {
     "/": {
-      "title": "AI Automation & AI Agents for Businesses | Ostendic",
-      "description": "Ostendic builds AI automations, AI agents and websites that answer enquiries, follow up leads and take repetitive work off your team.",
+      "title": "AI Automation Agency & Custom AI Agents | Ostendic",
+      "description": "Ostendic builds AI agents and workflow automations for businesses. Answer enquiries, book appointments and keep your CRM up to date.",
       "ogImage": "",
       "noindex": false,
       "ogTitle": "Ostendic | AI Automation & Intelligent Business Solutions",
@@ -11,26 +11,26 @@
       "twitterDescription": "Automate repetitive work, integrate intelligent AI agents, and simplify business operations with practical AI solutions."
     },
     "/services": {
-      "title": "AI Automation, AI Agents & Web Development | Ostendic",
-      "description": "Every Ostendic service in one place: AI automation, AI agents, workflow automation, AI consulting and websites. Find your fit in a minute.",
+      "title": "AI, Workflow Automation & Web Development | Ostendic",
+      "description": "Compare AI automation, custom AI agents, workflow automation, consulting and web development. Choose a service based on the work slowing your team down.",
       "ogImage": "",
       "noindex": false
     },
     "/services/ai-automation": {
-      "title": "AI Automation Services for Businesses | Ostendic",
-      "description": "AI automation that answers enquiries, follows up leads and moves data between your tools. Built around your workflow, with you in control.",
+      "title": "AI Automation Services for Business | Ostendic",
+      "description": "Use AI automation to sort enquiries, extract details from emails and draft follow-ups. Your team reviews exceptions before anything goes out.",
       "ogImage": "",
       "noindex": false
     },
     "/services/ai-agent-development": {
-      "title": "AI Agent Development: Chat & Voice Agents | Ostendic",
-      "description": "Custom AI agents that answer customers, call new leads and book appointments around the clock, using your own information and limits you set.",
+      "title": "Custom AI Agents for Chat and Voice | Ostendic",
+      "description": "Our AI agent development team builds chat and voice agents that answer questions, qualify leads and book appointments using your business information.",
       "ogImage": "",
       "noindex": false
     },
     "/services/workflow-automation": {
-      "title": "Workflow Automation Services | Ostendic",
-      "description": "We connect your forms, CRM, sheets and email so orders, invoices and updates happen on their own, with alerts if anything fails.",
+      "title": "Workflow Automation Services for CRM & Email | Ostendic",
+      "description": "Connect forms, email, spreadsheets and your CRM. Our workflow automations assign leads, sync records and alert your team when a step fails.",
       "ogImage": "",
       "noindex": false
     },
@@ -71,19 +71,19 @@
       "noindex": false
     },
     "/book": {
-      "title": "Book a Call | Ostendic",
+      "title": "Book a Call About AI or Web Development | Ostendic",
       "description": "Book a short call with Harsh Dubey of Ostendic about a workflow you would like to automate, an AI agent idea, AI integration or a new website.",
       "ogImage": "",
       "noindex": false
     },
     "/privacy": {
-      "title": "Privacy | Ostendic",
+      "title": "Website Privacy Policy | Ostendic",
       "description": "How Ostendic handles the details you send through the enquiry form: what we collect, why, how long we keep it and how to have it deleted.",
       "ogImage": "",
       "noindex": false
     },
     "/terms": {
-      "title": "Terms | Ostendic",
+      "title": "Website Terms of Use | Ostendic",
       "description": "Terms of use for the Ostendic website, and how project work is governed by the written scope and agreement for each engagement.",
       "ogImage": "",
       "noindex": false

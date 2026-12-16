@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { page, pageHead, btn } from './ui.mjs';
 import { site, pillars, pending, pagesCopy } from './data.mjs';
 import * as P from './pages.mjs';
+import { cases } from './use-cases.mjs';
 import { posts, BLOG_IS_PLACEHOLDER, plainText, futureDated, src as mediaSrc } from './blog.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -52,6 +53,18 @@ for (const s of pillars) add(`services/${s.slug}.html`, page({
     crumbs([['Home', '/'], ['Services', '/services'], [s.title, s.path]]),
   ],
 }));
+for (const item of cases) {
+  const parent = pillars.find(s => s.slug === item.parent);
+  add(item.path.slice(1) + '.html', page({
+    title: item.title + site.seo.titleSuffix, desc: item.intro, current: item.path,
+    body: P.useCase(item), noindex: SEO[parent.path].noindex,
+    jsonld: [
+      { '@context': 'https://schema.org', '@type': 'Service', name: item.name,
+        serviceType: item.name, description: item.intro, url: site.url + item.path, provider: ORG },
+      crumbs([['Home', '/'], ['Services', '/services'], [parent.title, parent.path], [item.name, item.path]]),
+    ]
+  }));
+}
 add('work.html', page({ ...seoFor('/work'), body: P.work(), jsonld: [crumbs([['Home', '/'], ['Work', '/work']])] }));
 add('about.html', page({ ...seoFor('/about'), body: P.about(), jsonld: [
   { '@context': 'https://schema.org', '@type': 'AboutPage', name: SEO['/about'].title, url: site.url + '/about', about: ORG },
@@ -87,7 +100,7 @@ for (const p of posts) {
     { '@context': 'https://schema.org', '@type': 'BlogPosting',
       headline: p.title.slice(0, 110), description: desc, mainEntityOfPage: url, url,
       datePublished: p.publishedAt, dateModified: p.updatedAt || p.publishedAt,
-      author: { '@type': 'Person', name: p.author },
+      author: p.author === site.name ? ORG : { '@type': 'Person', name: p.author },
       publisher: { '@type': 'Organization', name: site.name, url: site.url, logo: { '@type': 'ImageObject', url: abs(site.logo.nav) } },
       ...(img ? { image: [abs(img)] } : {}),
       articleSection: p.category, ...(p.tags.length ? { keywords: p.tags.join(', ') } : {}), wordCount: words, inLanguage: 'en-IN' },
@@ -162,6 +175,7 @@ for (const gone of ['careers.html', 'resources.html', 'services/agentic-ai-workf
 const routes = ['/', '/services', ...pillars.map(s => s.path), '/work', '/about',
   ...(BLOG_IS_PLACEHOLDER || SEO['/blog'].noindex ? [] : ['/blog']),
   '/contact', ...(site.booking ? ['/book'] : [])].filter(r => !SEO[r].noindex);
+routes.push(...cases.filter(item => routes.includes('/services/' + item.parent)).map(item => item.path));
 const blogUrls = BLOG_IS_PLACEHOLDER ? [] : posts.filter(p => !p.seo.noindex && !p.seo.canonical);
 add('sitemap.xml',
 `<?xml version="1.0" encoding="UTF-8"?>

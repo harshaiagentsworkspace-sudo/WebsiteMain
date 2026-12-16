@@ -10,6 +10,7 @@ import * as S from './sections.mjs';
 import { mock, heroScene, sidePhoto, stockImg, toastCard } from './mockups.mjs';
 import { posts, readingTime, renderBody, fmtDate, src as mediaSrc } from './blog.mjs';
 import { sanitizeInline, SERVICE_SLUGS } from './schema.mjs';
+import { cases } from './use-cases.mjs';
 
 /* ========================= HOME =========================
    AI first: the automation offer, the problems it solves and the three
@@ -117,9 +118,11 @@ ${P.matcher && P.matcher.length ? `
     </div>
     ${S.workflowFigure('ai-call', { name: 'AI call on every enquiry', title: 'AI call on every enquiry', done: 'Enquiry called, appointment booked, owner notified' })}
     <p class="wf__note label">Example workflow, shown for illustration. Every build is designed around your own tools and rules.</p>
+    ${posts.some(p => p.slug === 'what-an-ai-workflow-actually-does') ? alink('Compare AI agents and workflow automation in a booking example', '/blog/what-an-ai-workflow-actually-does') : ''}
   </div>
 </section>
 ${S.processSection()}
+${caseLinks(cases)}
 ${P.faq && P.faq.length ? S.faqSection('Questions about our services', P.faq, { clip: 'clients-vortex' }) : ''}
 <section class="section section--sm svc-cta svc-cta--panel">
   <div class="wrap svc-cta__in">
@@ -191,7 +194,51 @@ const detailBlocks = (details) => `
 </section>`;
 
 /* closing call to action and the other services, shared by both layouts */
+const serviceGuide = (slug) => {
+  const guide = {
+    'ai-automation': 'ai-automation-builder-or-agency',
+    'ai-agent-development': 'ai-agents-for-appointment-booking',
+    'workflow-automation': 'what-an-ai-workflow-actually-does',
+  }[slug];
+  const post = posts.find(p => p.slug === guide);
+  return post ? `<p>${alink(post.title, '/blog/' + post.slug)}</p>` : '';
+};
+
+const caseLinks = items => items.length ? `
+<section class="section section--sm section--white">
+  <div class="wrap">
+    <h2 class="h3">Automation by task</h2>
+    <ul class="related related--tasks">
+      ${items.map(item => `<li><a class="related__link" href="${item.path}">
+        <span class="related__ico">${serviceIconFor(item.parent, { size: 28 })}</span>
+        <span class="related__t"><strong class="h4">${esc(item.name)}</strong><span class="body-sm">${esc(item.intro)}</span></span>
+        <span class="related__go">${ico.right}</span>
+      </a></li>`).join('')}
+    </ul>
+  </div>
+</section>` : '';
+
+export const useCase = item => {
+  const parent = pillar[item.parent];
+  const project = item.slug === 'ai-lead-qualification' && published.find(p => p.slug === 'vms-careline');
+  const details = project ? [...item.details, {
+    heading: 'Enquiry follow-up at ' + project.name,
+    paragraphs: [project.problem, project.built, project.contribution].filter(Boolean)
+  }] : item.details;
+  return pageHead({ label: parent.title, lines: [item.name], lead: item.intro,
+    actions: btn('Discuss this workflow', S.enquiryHref(item.parent), 'primary') })
+    + detailBlocks(details)
+    + `<section class="section section--sm section--tint"><div class="wrap">
+        <h2 class="h3">Explore the next step</h2>
+        <p>${alink(parent.title + ' services', parent.path)}</p>
+        ${project ? `<p>${alink('View the VMS Careline project', '/work#vms-careline')}</p>` : ''}
+        ${serviceGuide(item.parent)}
+        <div class="btn-row">${serviceActions(parent)}</div>
+      </div></section>`;
+};
+
 const serviceTail = (s, others) => `
+${caseLinks(cases.filter(item => item.parent === s.slug))}
 <section class="section section--sm svc-cta svc-cta--panel">
   <div class="wrap svc-cta__in">
     <h2 class="h3">${esc(s.slug === 'web-development' ? 'Planning a new website, or a better one?' : 'Tell us what’s taking your team’s time.')}</h2>
@@ -202,7 +249,7 @@ const serviceTail = (s, others) => `
   <div class="wrap">
     <div class="shead">
       <p class="label">Related services</p>
-      <div class="shead__main"><h2 class="h2">Other ways we can help</h2></div>
+      <div class="shead__main"><h2 class="h2">Other ways we can help</h2>${serviceGuide(s.slug)}</div>
     </div>
     <ul class="related">
       ${others.map(o => `<li><a class="related__link" href="${o.path}">

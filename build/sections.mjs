@@ -20,7 +20,7 @@ import { WORKFLOWS, workflowSvg, runMs, stepCount } from './workflows.mjs';
 import { stockImg, heroScene } from './mockups.mjs';
 
 /* the enquiry form, arriving with a service preselected */
-export const enquiryHref = (slug) => `/contact${slug ? `?service=${slug}` : ''}#message`;
+export const enquiryHref = (slug) => slug ? `/contact#service=${slug}` : '/contact#message';
 
 /* ---------- HERO ----------
    The vortex clip is atmosphere, not content: a poster paints immediately
