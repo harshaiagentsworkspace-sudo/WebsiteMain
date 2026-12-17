@@ -20,7 +20,7 @@ export default async function handler(req, res) {
   const e = {
     name: str(b.name, 120), email: str(b.email, 200), phone: str(b.phone, 40), company: str(b.company, 160),
     interest: str(b.interest, 120), budget: str(b.budget, 80), message: str(b.message, 5000),
-    page: str(b.page, 200), ua: str(req.headers['user-agent'], 200),
+    page: str(b.page, 200), source: str(b.source, 80), campaign: str(b.campaign, 120), ua: str(req.headers['user-agent'], 200),
   };
   if (!e.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e.email) || e.message.length < 10) return send(res, 422, { error: 'Missing details' });
   if (!(await allow(`enq:${ip(req)}`, 8, 3600))) return send(res, 429, { error: 'Too many messages' });
