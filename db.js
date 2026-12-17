@@ -11,6 +11,7 @@
    fail, it throws, so the visitor sees an honest error with the email. */
 window.submitLead = async function (data) {
   var key = window.OSTENDIC_FORM_KEY;
+  var campaign = new URLSearchParams(location.search);
 
   var email = !key ? Promise.reject(new Error('Contact form is not configured (no Web3Forms access key).')) :
     fetch('https://api.web3forms.com/submit', {
@@ -42,6 +43,7 @@ window.submitLead = async function (data) {
       name: data.name, email: data.email, phone: data.phone || '', company: data.company || '',
       interest: data.interest || '', budget: data.budget || '', message: data.message || data.project_description,
       page: location.pathname,
+      source: campaign.get('utm_source') || '', campaign: campaign.get('utm_campaign') || '',
     }),
   }).then(function (res) {
     if (res.status !== 202) throw new Error('Inbox not stored (' + res.status + ')');

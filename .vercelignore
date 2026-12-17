@@ -7,3 +7,5 @@ legacy/
 uploads/
 .data/
 assets/internal_all.csv
+
+integrations/
