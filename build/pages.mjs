@@ -7,49 +7,33 @@ import {
 } from './data.mjs';
 import { esc, ico, btn, alink, head, pageHead, startBtn, waBtn, telBtn, principleIcon, brandMark, serviceIconFor } from './ui.mjs';
 import * as S from './sections.mjs';
-import { mock, heroScene, sidePhoto, stockImg, toastCard } from './mockups.mjs';
+import { mock, heroScene } from './mockups.mjs';
 import { posts, readingTime, renderBody, fmtDate, src as mediaSrc } from './blog.mjs';
 import { sanitizeInline, SERVICE_SLUGS } from './schema.mjs';
 import { cases } from './use-cases.mjs';
 
-/* ========================= HOME =========================
-   AI first: the automation offer, the problems it solves and the three
-   core AI services come before the (secondary) website section. The
-   closing "Still doing work that could be automated?" invitation is the
-   footer CTA, shared by every page. */
+/* Lead with the workflow review and show the process before the service catalogue. */
 export const home = () => `
 ${S.hero()}
 ${S.statsBar()}
 ${S.problemsSection()}
+${S.processSection({ home: true })}
 ${S.solutionsSection()}
 ${S.showcaseSection()}
 ${S.serviceChapters({ icons: true, ring: true, video: true })}
 ${S.webSection()}
 ${S.selectedWork()}
 ${S.audiencesSection()}
-${S.processSection({ home: true })}
 ${S.whySection()}
 ${S.faqSection(homeCopy.faq.heading, homeCopy.faq.items, { clip: 'hero-vortex' })}
 `;
 
 /* ========================= SERVICES ========================= */
-/* /services: pictures first. Hero with a real photo and live-looking
-   notifications, the four AI services as large photo cards and website
-   development as a wide card, a problem → service matcher, one example
-   workflow that runs, the process and an FAQ. Glass sections over clips. */
-const SVC_CARD = {
-  'ai-automation': ['automation-hero', ['spark', 'Reply sent', 'Enquiry answered at 09:02']],
-  'ai-agent-development': ['agents-hero', ['calendar', 'Appointment booked', 'Tue 10:30, confirmed']],
-  'workflow-automation': ['workflow-after', ['file', 'Invoice #1043 created', 'From a new order']],
-  'ai-consulting': ['consulting-hero', ['spark', '3 quick wins found', 'In your AI plan', 'ai']],
-  'web-development': ['web-after', ['mail', 'New enquiry', 'From your website']],
-};
+/* Shared service links on Services and About. */
 const svcCard = (s, wide = false) => {
-  const [photo, t] = SVC_CARD[s.slug] || [];
   const chips = (s.visual ? s.visual.cards.slice(0, 3).map(c => c.title) : s.build.slice(0, 3));
   return `<li class="scard${wide ? ' scard--wide' : ''}">
         <a class="scard__in" href="${s.path}">
-          <span class="scard__media">${photo ? stockImg(photo) : ''}${t ? `<span class="scard__toast">${toastCard(t)}</span>` : ''}</span>
           <span class="scard__body">
             <span class="scard__ico">${serviceIconFor(s.slug, { size: 22 })}</span>
             <strong class="h3">${esc(s.title)}</strong>
@@ -71,7 +55,7 @@ export const servicesIndex = () => {
       <p class="label svh__label"><span class="svh__ico">${serviceIconFor('ai-automation', { size: 20 })}</span>${esc(P.label)}</p>
       ${head([P.heading], 'h1', 'h1')}
       <p class="lead">${esc(P.lead)}</p>
-      <div class="btn-row">${btn('Tell Us What’s Taking Your Time', S.enquiryHref(''), 'primary', { avatar: true, eager: true })}${site.booking ? btn('Book a quick call', '/book', 'ghost', { icon: 'calendar' }) : waBtn('ghost')}</div>
+      <div class="btn-row">${startBtn('primary')}${site.booking ? btn('Describe your workflow', S.enquiryHref(''), 'ghost') : waBtn('ghost')}</div>
     </div>
     <div class="svh__visual">${heroScene('services')}</div>
   </div>
@@ -126,8 +110,8 @@ ${caseLinks(cases)}
 ${P.faq && P.faq.length ? S.faqSection('Questions about our services', P.faq, { clip: 'clients-vortex' }) : ''}
 <section class="section section--sm svc-cta svc-cta--panel">
   <div class="wrap svc-cta__in">
-    <h2 class="h3">Tell us what’s taking your team’s time.</h2>
-    <div class="btn-row">${btn('Tell Us What’s Taking Your Time', S.enquiryHref(''), 'primary', { avatar: true })}${site.booking ? btn('Book a quick call', '/book', 'ghost', { icon: 'calendar' }) : waBtn('ghost')}</div>
+    <h2 class="h3">Which step is slowing your team down?</h2>
+    <div class="btn-row">${startBtn('primary')}${site.booking ? btn('Describe your workflow', S.enquiryHref(''), 'ghost') : waBtn('ghost')}</div>
   </div>
 </section>
 `;
@@ -167,14 +151,18 @@ const gridCols = (n) => n % 4 === 0 ? 4 : n % 3 === 0 ? 3 : Math.min(n, 4);
 /* the main call to action on each service page; it opens the enquiry form
    with this service already chosen */
 const SERVICE_CTA = {
-  'ai-automation': 'Discuss Your Workflow',
-  'ai-agent-development': 'Discuss an AI Agent Idea',
-  'workflow-automation': 'Let’s Discuss Your Business Process',
-  'ai-consulting': 'Find Automation Opportunities',
-  'web-development': 'Talk About Your Website',
+  'ai-automation': 'Describe your workflow',
+  'ai-agent-development': 'Discuss an AI agent',
+  'workflow-automation': 'Describe your process',
+  'ai-consulting': 'Describe your process',
+  'web-development': 'Discuss your website',
 };
-const serviceActions = (s) => btn(SERVICE_CTA[s.slug] || 'Tell Us What’s Taking Your Time', S.enquiryHref(s.slug), 'primary', { avatar: true, eager: true })
-  + (site.booking ? btn('Book a quick call', '/book', 'ghost', { icon: 'calendar' }) : waBtn('ghost'));
+const serviceActions = (s) => {
+  const enquire = (kind) => btn(SERVICE_CTA[s.slug] || 'Discuss your workflow', S.enquiryHref(s.slug), kind);
+  if (!site.booking) return enquire('primary') + waBtn('ghost');
+  if (s.slug === 'web-development') return enquire('primary') + btn(links.startLabel, links.start, 'ghost');
+  return startBtn('primary') + enquire('ghost');
+};
 
 /* longer explanations: heading on the left, text on the right, hairline
    between blocks (the same rhythm as the facts lists) */
@@ -320,7 +308,7 @@ const visualServicePage = (s, tail) => {
     const b = V[k];
     return `<div class="ba__side ba__side--${k}">
         <p class="ba__tag"><span class="ba__ico">${k === 'before' ? X_ICO : OK_ICO}</span>${esc(b.title)}</p>
-        <div class="ba__stage${sidePhoto(s.slug, k) ? ' ba__stage--photo' : ''}" aria-hidden="true">${sidePhoto(s.slug, k)}${mock(b.mock)}</div>
+        <div class="ba__stage" aria-hidden="true">${mock(b.mock)}</div>
         <ul class="ba__pts">${b.points.map(p => `<li><span class="ba__ico">${k === 'before' ? X_ICO : OK_ICO}</span>${esc(p)}</li>`).join('')}</ul>
       </div>`;
   };
@@ -377,7 +365,7 @@ ${V.workflow ? `
   <div class="wrap">
     <div class="shead">
       <p class="label">How it works</p>
-      <div class="shead__main"><h2 class="h2">From first call to up and running.</h2></div>
+      <div class="shead__main"><h2 class="h2">${s.slug === 'web-development' ? 'From first call to launch.' : 'How we work with your team'}</h2></div>
     </div>
     <ol class="how how--${V.steps.length}">
       ${V.steps.map((st, n) => `<li class="how__step"><span class="how__n tnum">${n + 1}</span><h3 class="h4">${esc(st.title)}</h3><p class="body-sm">${esc(st.text)}</p></li>`).join('')}
@@ -506,6 +494,10 @@ ${pageHead({
   <div class="wrap">
     ${published.slice(1).map(workCase).join('')}
 
+    <div class="note" id="marketing-workflow">
+      <h2 class="h4">Marketing campaign review</h2>
+      <p class="body-sm">Our in-house marketing prototype lets one person check account research, edit email and social drafts and approve a campaign for handover. An edit triggers a fresh review. The operator imports AI drafts manually. Live sourcing, sending and publishing are planned.</p>
+    </div>
     <div class="note">
       <h2 class="h4">${esc(PC.work.noteTitle)}</h2>
       <p class="body-sm">${esc(PC.work.noteText)}</p>
@@ -515,10 +507,6 @@ ${pageHead({
 `;
 
 /* ========================= ABOUT ========================= */
-/* About: the principles get a photo of the situation each one is about.
-   Stock people never stand in for the Ostendic team: the founder is the
-   only face of the company; photos show the businesses we build for. */
-const ABOUT_PHOTOS = ['about-problem', 'about-cost', 'about-running', 'about-loop'];
 const aboutClients = () => {
   const C = PC.about.clients;
   if (!C || !C.items.length) return '';
@@ -529,10 +517,10 @@ const aboutClients = () => {
       <p class="label">${esc(C.label)}</p>
       <div class="shead__main"><h2 class="h2">${esc(C.heading)}</h2></div>
     </div>
-    <ul class="mosaic mosaic--${C.items.length}">
-      ${C.items.map(x => `<li class="mosaic__item">${stockImg(x.photo)}<span class="mosaic__cap">${esc(x.label)}</span></li>`).join('')}
+    <ul class="sectors">
+      ${C.items.map(x => `<li><h3 class="h4">${esc(x.label)}</h3><p class="body-sm">${esc(x.example)}</p></li>`).join('')}
     </ul>
-    ${C.note ? `<p class="label mosaic__note">${esc(C.note)}</p>` : ''}
+    ${C.note ? `<p class="label sectors__note">${esc(C.note)}</p>` : ''}
   </div>
 </section>`;
 };
@@ -559,7 +547,7 @@ ${S.statsBar()}
       <div class="shead__main"><h2 class="h2">${esc(PC.about.approachHeading)}</h2></div>
     </div>
     <ul class="glass-grid glass-grid--4">
-      ${aboutCopy.approach.map(([t, d, icon], n) => `<li class="glass${ABOUT_PHOTOS[n] ? ' glass--photo' : ''}">${ABOUT_PHOTOS[n] ? `<figure class="glass__photo">${stockImg(ABOUT_PHOTOS[n])}</figure>` : ''}<span class="glass-cards__top"><span class="glass__tile">${principleIcon(icon, { size: 28 })}</span></span><h3 class="h4">${esc(t)}</h3><p class="body-sm">${esc(d)}</p></li>`).join('')}
+      ${aboutCopy.approach.map(([t, d, icon]) => `<li class="glass"><span class="glass-cards__top"><span class="glass__tile">${principleIcon(icon, { size: 28 })}</span></span><h3 class="h4">${esc(t)}</h3><p class="body-sm">${esc(d)}</p></li>`).join('')}
     </ul>
   </div>
 </section>
@@ -621,9 +609,9 @@ export const contact = () => {
           <select id="f-budget" name="budget">${budgets.map(b => `<option>${esc(b)}</option>`).join('')}</select>
         </div>
         <div class="field" data-req>
-          <label for="f-project">Your business challenge</label>
+          <label for="f-project">Which process would you like to improve?</label>
           <textarea id="f-project" name="project" required minlength="10" aria-describedby="e-project"
-            placeholder="A few sentences is plenty. Which tasks take up your team’s time, which tools are involved, or what do you need from a website?"></textarea>
+            placeholder="What starts the work, which tools do you use and how often does it happen? Leave out private customer details."></textarea>
           <span class="err" id="e-project">Add a sentence or two so we know where to start.</span>
         </div>
         <!-- Spam trap: hidden from people and assistive tech; bots fill it. -->
@@ -647,14 +635,14 @@ export const contact = () => {
       <script>document.documentElement.setAttribute('data-ctab', location.hash === '#book' ? 'book' : 'message');</script>
       <div class="ctabs" role="tablist" aria-label="How to get in touch">
         <button class="ctabs__tab" type="button" role="tab" id="tab-message" aria-controls="panel-message" aria-selected="true" data-tab="message">Send a message</button>
-        <button class="ctabs__tab" type="button" role="tab" id="tab-book" aria-controls="panel-book" aria-selected="false" tabindex="-1" data-tab="book">Book a call</button>
+        <button class="ctabs__tab" type="button" role="tab" id="tab-book" aria-controls="panel-book" aria-selected="false" tabindex="-1" data-tab="book">Book a review</button>
       </div>
       <div class="ctabs__panel" role="tabpanel" id="panel-message" aria-labelledby="tab-message" tabindex="0">
         <div class="contact__form">${form}
         </div>
       </div>
       <div class="ctabs__panel" role="tabpanel" id="panel-book" aria-labelledby="tab-book" tabindex="0">
-        <p class="body">Pick a time that suits you.</p>
+        <p class="body">${esc(PC.book.lead)}</p>
         ${bookingPanel()}
         <p class="body-sm ctabs__alt"><a class="alink" href="#message" data-tab-link="message">Prefer to write? Send a message${ico.arrow}</a></p>
       </div>` : `
@@ -669,7 +657,6 @@ export const contact = () => {
       ${tabs}
     </div>
     <aside class="contact__side" aria-label="Other ways to reach us">
-      <figure class="contact__photo">${stockImg('contact-message')}<figcaption>A few lines is all we need to get started.</figcaption></figure>
       <ul class="direct">${direct}</ul>
       <div class="contact__who"><p class="label">Who you’ll talk to</p>${S.founderSig()}</div>
     </aside>
@@ -704,7 +691,7 @@ const bookingPanel = () => `
       </div>
       <div class="booking__state booking__state--done" data-state="done" hidden tabindex="-1" role="status">
         <span class="booking__ok" aria-hidden="true">${ico.check}</span>
-        <h2 class="h3">Your call is booked</h2>
+        <h2 class="h3">Your review is booked</h2>
         <p class="body">The calendar confirmed your booking. A confirmation email with the time and joining details is on its way to you.</p>
         <p class="body-sm">Need to change it? Use the reschedule link in that email.</p>
       </div>
@@ -724,7 +711,7 @@ export const book = () => `
 <section class="phead phead--book">
   <div class="wrap booking">
     <div class="booking__intro">
-      <p class="label">Book a call</p>
+      <p class="label">Workflow consultation</p>
       <h1 class="h1">${esc(PC.book.heading)}</h1>
       <p class="lead">${esc(PC.book.lead)}</p>
       <div class="sig">
@@ -800,7 +787,7 @@ export const blogPost = (p) => {
       <h2 class="h3">Still doing work that could be automated?</h2>
       <div class="post__cta-row">
         ${btn('Tell Us What’s Taking Your Time', S.enquiryHref(''), 'primary')}
-        ${site.booking ? `<a class="alink" href="/contact#book">Or book a quick call${ico.arrow}</a>` : ''}
+        ${site.booking ? `<a class="alink" href="/contact#book">Or book a workflow review${ico.arrow}</a>` : ''}
       </div>
     </aside>
     ${related.length ? `<section class="post__related" aria-label="Related posts"><p class="label">Keep reading</p><ul class="posts">${related.map(postCard).join('')}</ul></section>` : ''}

@@ -1,103 +1,92 @@
 {
   "hero": {
+    "eyebrow": "AI & workflow automation consulting",
     "headline": [
-      "AI Automation and AI Agents",
-      "{for Your Business.}"
+      "Automate your workflow",
+      "{from start to finish.}"
     ],
-    "intro": "We build AI agents that answer calls and book appointments, workflow automations that keep your CRM up to date, and websites that bring in enquiries.",
-    "primaryButton": "See What AI Can Do for You",
-    "secondaryButton": "Tell Us What’s Slowing You"
+    "intro": "Show us one process that takes too much time. We’ll connect your tools, automate repetitive steps and measure the hours you get back, including time spent on approvals and corrections.",
+    "primaryButton": "Book a 20-minute review",
+    "secondaryButton": "See example workflows"
   },
   "problems": {
-    "heading": "How Many Hours Did Your Team Lose to Busywork This Week?",
-    "intro": "If any of these sound familiar, that’s time and revenue slipping away every single day. The good news: most of it can be handed to AI.",
+    "heading": "Where does your team lose time?",
+    "intro": "Walk through the last request your team completed. Count the times someone had to look something up, retype it or chase a decision.",
     "items": [
       {
-        "title": "The same questions, all day",
-        "text": "Prices, availability, “how does it work?” Your team answers them by hand while the enquiries that matter wait in line.",
-        "icon": "step-1-enquiry",
-        "photo": "agents-today"
+        "title": "The same questions",
+        "text": "Staff search the same documents for prices, availability or policies before they can reply.",
+        "icon": "step-1-enquiry"
       },
       {
-        "title": "Leads that go cold",
-        "text": "A lead that waits hours for a reply often books with someone else. When everyone’s busy, follow-ups are the first thing to slip.",
-        "icon": "step-4-reminder",
-        "photo": "automation-today"
+        "title": "Approvals that stall",
+        "text": "A quote waits in someone’s inbox. The next person has to chase a decision before they can send it.",
+        "icon": "step-4-reminder"
       },
       {
-        "title": "Copy, paste, repeat",
-        "text": "Details typed from emails and forms into your CRM, sheets and invoices. Slow, boring and easy to get wrong.",
-        "icon": "ai-06-automation",
-        "photo": "workflow-today"
+        "title": "Repeated data entry",
+        "text": "Someone copies order details from an email into a spreadsheet and types them again in the billing system.",
+        "icon": "ai-06-automation"
       },
       {
-        "title": "Tools that don’t talk",
-        "text": "Your CRM, inbox, forms and spreadsheets each hold part of the story, so your people end up being the glue.",
-        "icon": "ai-07-integrations",
-        "photo": "consulting-today"
+        "title": "Weekly reports by hand",
+        "text": "Every Monday, someone exports the same figures from three tools and checks the totals before sharing an update.",
+        "icon": "ai-07-integrations"
       }
     ]
   },
   "solutions": {
-    "heading": "Put AI on the Work Nobody Wants to Do.",
-    "intro": "Here’s what we build. Every system is designed around how your business already runs, and your people stay in charge of the decisions that matter.",
+    "heading": "What could your team hand over?",
+    "intro": "Your rules decide which steps can run automatically. You choose when someone needs to check the work.",
     "items": [
       {
-        "title": "Workflows that run themselves",
-        "text": "An order, form or email turns into the right records, invoices and messages automatically. No re-typing, no missed steps.",
+        "title": "Prepare a quote",
+        "text": "AI reads a parts list. Your catalogue supplies the prices. A salesperson checks uncertain matches and approves the quote before it goes out.",
         "service": "workflow-automation",
         "icon": "ai-06-automation"
       },
       {
-        "title": "AI that qualifies your leads",
-        "text": "Every new lead is read and scored against your criteria, and the promising ones land with the right person in minutes, not days.",
+        "title": "Route a new enquiry",
+        "text": "Classify the request using your criteria, update the CRM and assign the right person. Flag missing details before the handover.",
         "service": "ai-automation",
         "icon": "ai-03-leads"
       },
       {
-        "title": "Enquiries answered in minutes",
-        "text": "Website, email and WhatsApp enquiries collected in one place and answered from your own information, with your team approving where you want.",
-        "service": "ai-automation",
+        "title": "Draft a weekly report",
+        "text": "Collect figures from your tools, check the totals and prepare a summary with links to the source records for review.",
+        "service": "workflow-automation",
         "icon": "step-1-enquiry"
       },
       {
-        "title": "AI agents that take action",
-        "text": "Agents that call leads, book appointments and update your tools, working inside the limits you set and asking before anything important.",
+        "title": "Book an appointment",
+        "text": "An AI agent checks availability, confirms the chosen slot and logs the booking. A person handles unusual requests.",
         "service": "ai-agent-development",
         "icon": "ai-02-multi-agent"
       }
     ]
   },
   "showcase": {
-    "heading": "Watch an Automation Do a Day’s Work in Seconds.",
-    "intro": "Pick a workflow and press run. From a simple follow-up email to an AI voice agent that calls every new enquiry within a minute.",
+    "heading": "See a workflow from start to finish.",
+    "intro": "Run an example to see how information moves between tools and where a person gets involved.",
     "workflows": [
       {
-        "id": "ai-call",
-        "tab": "AI call on every enquiry",
-        "title": "Every enquiry gets a call back in under a minute.",
-        "summary": "Most enquiries go cold while they wait for a reply. Here an AI voice agent phones each new lead straight away, answers their questions from your own information and books them in, while your team gets on with the work in front of them.",
-        "done": "Enquiry called, appointment booked, owner notified",
+        "id": "weekly-report",
+        "tab": "Weekly AI report",
+        "title": "From last week’s figures to Monday’s report.",
+        "summary": "Each Monday the workflow gathers sales and enquiry data, compares the figures with the previous week and sends a summary. Track preparation time and corrections to see how much work it saves.",
+        "done": "Report written and sent",
         "steps": [
           {
-            "title": "Every channel, one flow",
-            "text": "Website forms, lead ads and missed calls start the same workflow. Duplicates are removed and each lead is saved to your CRM."
+            "title": "Gathers the numbers",
+            "text": "At 8 am every Monday it reads last week’s sales, enquiries and call outcomes from the tools you already use."
           },
           {
-            "title": "Called straight away",
-            "text": "Inside your opening hours, the AI voice agent calls the lead immediately. Outside them, it waits and calls as soon as you open."
+            "title": "Writes the summary",
+            "text": "An AI model turns the figures into a short report and compares them with the week before."
           },
           {
-            "title": "A real conversation",
-            "text": "It introduces itself as an AI assistant, answers from your own prices and FAQs, qualifies the lead and offers free slots from your calendar."
-          },
-          {
-            "title": "The right next step",
-            "text": "Booked calls get a confirmation message. Warm leads go to your sales team, unanswered calls are retried, and the rest are updated in the CRM."
-          },
-          {
-            "title": "Logged and summarised",
-            "text": "Every call is saved with a transcript and a short summary, and you get a note of what happened."
+            "title": "Sends it to you",
+            "text": "The summary arrives as a chat message, with the full report attached as a PDF by email."
           }
         ]
       },
@@ -127,23 +116,31 @@
         ]
       },
       {
-        "id": "weekly-report",
-        "tab": "Weekly AI report",
-        "title": "Your week in numbers, written up before Monday starts.",
-        "summary": "Sales, enquiries and call outcomes collected from your tools every Monday morning, then turned by AI into a short plain-English report sent to your phone and inbox.",
-        "done": "Report written and sent",
+        "id": "ai-call",
+        "tab": "AI call on every enquiry",
+        "title": "From a new enquiry to a booked appointment.",
+        "summary": "An AI assistant calls during your agreed hours, answers questions using approved information and offers times from your calendar. Your team takes over when a request falls outside the rules.",
+        "done": "Enquiry called, appointment booked, owner notified",
         "steps": [
           {
-            "title": "Gathers the numbers",
-            "text": "At 8 am every Monday it reads last week’s sales, enquiries and call outcomes from the tools you already use."
+            "title": "Every channel, one flow",
+            "text": "Website forms, lead ads and missed calls start the same workflow. Duplicates are removed and each lead is saved to your CRM."
           },
           {
-            "title": "Writes the summary",
-            "text": "An AI model turns the figures into a short report and compares them with the week before."
+            "title": "Called straight away",
+            "text": "Inside your opening hours, the AI voice agent calls the lead immediately. Outside them, it waits and calls as soon as you open."
           },
           {
-            "title": "Sends it to you",
-            "text": "The summary arrives as a chat message, with the full report attached as a PDF by email."
+            "title": "A real conversation",
+            "text": "It introduces itself as an AI assistant, answers from your own prices and FAQs, qualifies the lead and offers free slots from your calendar."
+          },
+          {
+            "title": "The right next step",
+            "text": "Booked calls get a confirmation message. Warm leads go to your sales team, unanswered calls are retried, and the rest are updated in the CRM."
+          },
+          {
+            "title": "Logged and summarised",
+            "text": "Every call is saved with a transcript and a short summary, and you get a note of what happened."
           }
         ]
       }
@@ -151,7 +148,7 @@
     "note": "Example workflows, shown for illustration. Every build is designed around your own tools, timings and rules."
   },
   "services": {
-    "heading": "Our Core Services",
+    "heading": "How we automate your workflow",
     "panels": {
       "ai-automation": {
         "title": "AI Automation & Workflow Solutions",
@@ -181,20 +178,20 @@
       },
       "workflow-automation": {
         "title": "Workflow Automation",
-        "summary": "Your tools connected and your repeat processes automated, with alerts the moment anything needs a person.",
-        "who": "Businesses where the same details get re-typed across forms, inboxes, CRMs and spreadsheets.",
-        "problem": "Your tools don’t talk to each other, so people fill the gaps by hand, and details slip through.",
-        "build": "Workflow mapping, tool integrations, lead routing, reporting automation and administrative workflows.",
+        "summary": "We connect each step from the first request to the finished job, including approvals, records and alerts.",
+        "who": "Teams handling repeat orders, reports, quotes or service requests across several tools.",
+        "problem": "Staff retype the same information, check for missing details and chase the next person in line.",
+        "build": "A workflow that applies your rules, routes exceptions and logs each completed step.",
         "includes": [
-          "Mapping the process step by step",
-          "Connecting the tools involved",
-          "Error handling and alerts",
-          "Monitoring after go-live"
+          "Measuring the current process",
+          "Connecting your existing tools",
+          "Testing exceptions and approvals",
+          "Comparing time and errors after launch"
         ]
       },
       "ai-consulting": {
         "title": "AI Strategy & Integration",
-        "summary": "Find exactly where AI will save you time and money, and get a clear, prioritised plan to make it happen.",
+        "summary": "We map a real process with your team, estimate the time you could recover and compare that value with the cost of making the change.",
         "who": "Owners and leadership teams who know AI matters but want a clear answer on where to start.",
         "problem": "Hundreds of AI tools, lots of noise, and very little clarity on which ones fit your business or what they really cost.",
         "build": "AI readiness assessments, workflow audits, tool selection, integration planning and implementation roadmaps.",
@@ -221,85 +218,81 @@
     }
   },
   "web": {
-    "heading": "A Website That Wins You Work, Not Just One That Exists.",
+    "heading": "Connect your website to the work that follows.",
     "intro": "Your website is often the first conversation a customer has with you. We design and build fast, mobile-first sites that make it obvious what you do and easy to say yes, and we can connect them straight to your automations.",
     "points": [
       "Custom-designed business websites and landing pages",
       "Looks sharp on phone, tablet and desktop",
       "SEO foundations built in from day one",
       "Clear paths from visitor to enquiry",
-      "Fast loading, so nobody bounces",
+      "Fast page loads on desktop and mobile",
       "Forms, booking, WhatsApp and CRM connected"
     ],
     "button": "Explore Website Development"
   },
   "audiences": {
-    "heading": "Built for Businesses Where Every Enquiry Counts.",
+    "heading": "Where teams can put automation to work",
     "items": [
       {
         "title": "Hospitals & clinics",
         "text": "Patient enquiries answered, appointments booked and reminders sent, so your front desk can focus on the people in front of them.",
-        "icon": "ai-05-support",
-        "photo": "sector-health"
+        "icon": "ai-05-support"
       },
       {
         "title": "Real estate & hospitality",
-        "text": "High-value enquiries called back in minutes, site visits and bookings scheduled, and every lead followed up until it’s closed.",
-        "icon": "ai-03-leads",
-        "photo": "sector-realestate"
+        "text": "Route enquiries to the right person, schedule visits and record the outcome in your booking system.",
+        "icon": "ai-03-leads"
       },
       {
         "title": "Manufacturers & B2B",
         "text": "Orders, quotes, invoices and dealer updates flowing between your systems without anyone re-typing them.",
-        "icon": "ai-06-automation",
-        "photo": "sector-manufacturing"
+        "icon": "ai-06-automation"
       },
       {
         "title": "Businesses worldwide",
         "text": "Based in India, working with clients everywhere. We run projects remotely by video call, email and WhatsApp.",
-        "icon": "service-07-responsive",
-        "photo": "home-international"
+        "icon": "service-07-responsive"
       }
     ]
   },
   "process": {
-    "heading": "From Busywork to a System That Runs Itself.",
+    "heading": "From the first walkthrough to measured results",
     "steps": [
       {
-        "title": "Discover",
-        "text": "We learn how your business runs today, which tools you use and where the hours really go."
+        "title": "Walk through one real case",
+        "text": "Show us how the work starts, who handles each step and what happens when a request is incomplete."
       },
       {
-        "title": "Identify",
-        "text": "We pick the tasks worth automating first, and tell you honestly which ones aren’t."
+        "title": "Measure the manual work",
+        "text": "We count staff time, handoffs and corrections across a sample of routine cases and exceptions. Together we choose a target."
       },
       {
-        "title": "Design",
-        "text": "We design the solution: the tools it connects, the data it uses and where a person signs off."
+        "title": "Agree the scope and price",
+        "text": "You get a fixed quote, ongoing tool costs, delivery dates and a written list of tests the workflow needs to pass."
       },
       {
-        "title": "Implement",
-        "text": "We build it, test it on real cases and hand over everything your team needs to run it."
+        "title": "Build, test and hand over",
+        "text": "We connect your tools, test approvals and failures, and show your team how to pause the workflow and recover a failed run."
       },
       {
-        "title": "Optimise",
-        "text": "Once it’s live, we watch how it performs and keep improving it based on real results."
+        "title": "Check the results",
+        "text": "After launch we compare hands-on minutes, turnaround, completion and errors with the original process. You can see where work still needs attention."
       }
     ],
-    "note": "Responsible by design. Before anything is built, we agree what data each workflow can access, which AI services process it and which actions wait for a person’s approval. Every workflow keeps a log, and if something fails, someone is alerted straight away."
+    "note": "Before launch, we agree who can approve actions, what data each tool can use and who gets an alert when a step fails."
   },
   "why": {
-    "heading": "AI That Fits Your Business, Not the Other Way Round.",
-    "intro": "Ostendic is founder-led and deliberately small. You work directly with the person building your system, and every project is scoped and priced in writing.",
+    "heading": "What your team can expect",
+    "intro": "You work directly with the person building the workflow. We agree on a result your team can verify before you commit to the build.",
     "items": [
       {
-        "title": "We start with your business",
-        "text": "First we find what the manual work is costing you. Then we pick the tools, never the other way round.",
+        "title": "A baseline you can check",
+        "text": "We record how long the work takes today, including the time spent fixing mistakes.",
         "icon": "principle-1-problem"
       },
       {
-        "title": "AI only where it pays off",
-        "text": "If simpler automation, or no change at all, is the better answer, we’ll tell you.",
+        "title": "A clear reason for AI",
+        "text": "Rules handle calculations and routing. AI helps with variable inputs such as emails and documents.",
         "icon": "ai-01-agents"
       },
       {
@@ -318,8 +311,8 @@
         "icon": "principle-4-people"
       },
       {
-        "title": "No jargon, no surprises",
-        "text": "Plain language, a written scope and price before work starts, and handover notes your team can follow.",
+        "title": "Costs in writing",
+        "text": "See the build fee, recurring software costs and any optional support charges before you decide.",
         "icon": "principle-2-cost"
       }
     ]
@@ -332,8 +325,8 @@
         "a": "It’s software that handles the routine parts of your work for you. Workflow automation moves information between your tools and triggers the next step, and AI reads, sorts, summarises and drafts replies. Together they can answer enquiries, follow up leads or prepare reports, while your team handles anything that needs judgement."
       },
       {
-        "q": "How much time can AI automation save my team?",
-        "a": "It depends on the work. Tasks that happen often and follow a pattern, like replying to common enquiries, chasing leads or copying data between tools, are where the biggest savings usually are. We look at your actual process before estimating anything, so you get a realistic picture, not a sales pitch."
+        "q": "How do you measure the time saved?",
+        "a": "We compare staff minutes per completed case before and after launch, including approvals, exceptions and rework. For example, reducing a 30-minute task to 3 minutes across 100 cases per month would free 45 hours. That’s a hypothetical 90% reduction. Your target depends on the work involved. We also check completion rates, turnaround and errors."
       },
       {
         "q": "Which business tasks can be automated?",
@@ -348,8 +341,8 @@
         "a": "Regular automation follows fixed rules: the same input always leads to the same steps. An AI agent understands each case and decides its next step from a set of actions you allow, like answering a question, booking a slot or passing it to your team. Agents handle variety; fixed automation is simpler when the steps never change. Most systems use both."
       },
       {
-        "q": "Can an AI agent really call my leads?",
-        "a": "Yes. An AI voice agent can phone each new enquiry within a minute, introduce itself as an AI assistant, answer questions from your own information and book a time in your calendar. Anything it can’t handle goes straight to your team, and every call is logged with a summary."
+        "q": "What happens if the workflow fails?",
+        "a": "We test missing information, duplicates and connection failures before launch. A failed step is logged and the person responsible gets an alert with instructions for resolving it."
       },
       {
         "q": "Is my business data safe?",
@@ -360,8 +353,12 @@
         "a": "Yes. Alongside our AI work we design and build fast, mobile-first business websites that turn visitors into enquiries, and we can connect them straight to your automations."
       },
       {
-        "q": "How do we get started?",
-        "a": "Tell us which tasks are eating your team’s time, through the enquiry form or a quick call. We’ll ask a few questions, then tell you honestly whether automation makes sense and what a good first step looks like."
+        "q": "What happens in a 20-minute workflow review?",
+        "a": "Talk us through a recent example, how often it happens and which tools you use. Remove sensitive details first. We’ll recommend a starting point and a way to measure the result. If a simpler change would solve it, we’ll explain how."
+      },
+      {
+        "q": "How much does a custom workflow cost?",
+        "a": "We quote a fixed implementation fee once we understand the steps, tools and exceptions. You’ll see the scope, delivery dates, acceptance tests, ongoing tool costs and any optional support in writing. If a complex process needs a separate paid assessment, we agree its price with you first."
       }
     ]
   }

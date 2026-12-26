@@ -80,7 +80,7 @@ export const links = {
   whatsapp: site.whatsapp ? `https://wa.me/${site.whatsapp}` : null,
   tel: site.phone ? `tel:${site.phone.tel}` : null,
   start: site.booking ? '/book' : '/contact',
-  startLabel: site.booking ? 'Book a quick call' : 'Start a conversation',
+  startLabel: site.booking ? 'Book a workflow review' : 'Request a workflow review',
 };
 
 /* ---------- HOME PAGE ---------- */
@@ -126,14 +126,14 @@ export const pillar = Object.fromEntries(pillars.map(p => [p.slug, p]));
 /* ---------- PROCESS ----------
    /services keeps the full process; the homepage uses the editable one. */
 export const process = [
-  ['01', 'Conversation', 'You tell us what you need and what isn’t working today. If we’re not the right fit, we’ll say so.',
-    'An honest view of whether, and how, we can help'],
-  ['02', 'Written scope and price', 'What will be built, what isn’t included, the price and when payments are due, all in writing. Work starts once you’ve agreed to it.',
-    'A scope and price you can hold us to'],
-  ['03', 'Design and build', 'We share work in progress at agreed review points, so you can comment before anything is final.',
-    'Review points before anything is final'],
-  ['04', 'Launch and handover', 'We test, launch and hand over everything you need to run what we built.',
-    'Logins, access and notes for your team'],
+  ['01', 'Review the workflow', 'Walk us through a recent case. We identify the people, inputs, exceptions and time involved.',
+    'A recommendation on which step to tackle first'],
+  ['02', 'Agree the scope and cost', 'We estimate the hours you could recover, check your tools and agree the tests for a successful launch.',
+    'A written scope, fixed build fee and running costs'],
+  ['03', 'Build and test', 'We connect your systems and test routine cases, missing data, duplicates and rejected approvals with your team.',
+    'A working process your team can test before launch'],
+  ['04', 'Hand over and measure', 'We train the people who run it and compare staff time, turnaround and errors once enough cases have run.',
+    'Operating instructions and a before-and-after review'],
 ];
 export const processHome = {
   heading: home.process.heading,

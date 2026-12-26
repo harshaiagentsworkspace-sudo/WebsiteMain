@@ -6,9 +6,9 @@
     "principal": "Harsh Dubey",
     "principalRole": "Founder",
     "principalImage": "assets/harsh-dubey.jpg",
-    "sub": "Ostendic helps businesses automate repetitive work, integrate intelligent AI systems, and build smarter digital experiences.",
+    "sub": "Ostendic helps teams cut manual work through AI consulting, workflow design and custom automation.",
     "tagline": "Smarter Systems. Simpler Work. Better Business.",
-    "footer": "AI automation, custom AI agents, AI consulting and website development for businesses in India and abroad."
+    "footer": "AI consulting and end-to-end workflow automation for businesses in India and abroad."
   },
   "contact": {
     "phoneDisplay": "",
@@ -65,8 +65,8 @@
     ]
   },
   "footerCta": {
-    "heading": "Still Doing Work That Could Be Automated?",
-    "text": "Tell us which repetitive tasks are taking up your team’s time. We’ll help you explore whether automation makes sense for your business.",
-    "button": "Let’s Discuss Your Workflow"
+    "heading": "Which workflow takes up the most time?",
+    "text": "Bring one recent example with sensitive details removed. In 20 minutes, we’ll identify where to start, what needs your judgement and how to measure the result.",
+    "button": "Describe your workflow"
   }
 }

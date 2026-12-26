@@ -13,11 +13,11 @@
    data-saver or reduced motion) and the example workflows' pretend runs.
    =========================================================================== */
 import { readFileSync, existsSync } from 'node:fs';
-import { site, heroCopy, homeCopy, pillars, pillar, process, processHome, aboutCopy, published, kindLabel, pagesCopy } from './data.mjs';
+import { site, links, heroCopy, homeCopy, pillars, pillar, process, processHome, aboutCopy, published, kindLabel, pagesCopy } from './data.mjs';
 import { stats, statsDevWarning, STATS_ARE_PLACEHOLDER } from './stats.mjs';
 import { esc, ico, btn, alink, head, serviceIconFor, statIcon, principleIcon } from './ui.mjs';
 import { WORKFLOWS, workflowSvg, runMs, stepCount } from './workflows.mjs';
-import { stockImg, heroScene } from './mockups.mjs';
+import { heroScene } from './mockups.mjs';
 
 /* the enquiry form, arriving with a service preselected */
 export const enquiryHref = (slug) => slug ? `/contact#service=${slug}` : '/contact#message';
@@ -40,8 +40,8 @@ export const hero = () => `
     ${head(heroCopy.lines, 'display', 'h1')}
     <p class="lead hero__lead">${esc(heroCopy.lead)}</p>
     <div class="btn-row hero__cta">
-      ${btn(heroCopy.primaryButton, pillar['ai-automation'].path, 'primary', { icon: 'right' })}
-      ${btn(heroCopy.secondaryButton, enquiryHref('ai-automation'), 'ghost', { avatar: true, eager: true })}
+      ${btn(site.booking ? heroCopy.primaryButton : links.startLabel, links.start, 'primary', { avatar: true, eager: true })}
+      ${btn(heroCopy.secondaryButton, '#automations', 'ghost', { icon: 'right' })}
     </div>
     <ul class="hero__index" aria-label="Services">
       ${pillars.map(p => `<li><a href="${p.path}"><span class="tnum">${p.n}</span><span class="hero__index-t">${esc(p.short)}</span>${ico.right}</a></li>`).join('')}
@@ -129,7 +129,7 @@ export const selectedWork = () => {
     <div class="demos">
       <div class="demos__head">
         <h3 class="h4">Demo builds</h3>
-        <p class="body-sm">Products designed and built in-house by Ostendic. They show how we work, and are not client projects.</p>
+        <p class="body-sm">In-house examples of how we approach a business problem.</p>
       </div>
       <ul class="demos__list">
         ${demos.map(p => `
@@ -364,8 +364,7 @@ export const glassBg = (name) => `
 
 const glassCards = (items, { cols = 3, numbered = false, link } = {}) => `
     <ul class="glass-grid glass-grid--${cols} glass-cards">
-      ${items.map((x, i) => `<li class="glass${x.photo && stockImg(x.photo) ? ' glass--photo' : ''}">
-        ${x.photo && stockImg(x.photo) ? `<figure class="glass__photo">${stockImg(x.photo)}</figure>` : ''}
+      ${items.map((x, i) => `<li class="glass">
         <span class="glass-cards__top">
           <span class="glass__tile">${x.icon ? principleIcon(`${x.icon}.svg`, { size: 28 }) : ico.check}</span>
           ${numbered ? `<span class="glass__pill tnum">${String(i + 1).padStart(2, '0')}</span>` : ''}
@@ -528,7 +527,7 @@ export const processSection = ({ home = false } = {}) => home ? `
 <section class="section roadmap roadmap--home section--vid" id="process">${sectionVideo('/assets/process-bg.mp4')}
   <div class="wrap">
     <div class="shead">
-      <p class="label">Our AI consulting process</p>
+      <p class="label">How we work</p>
       <div class="shead__main">
         <h2 class="h2">${esc(processHome.heading)}</h2>
       </div>
@@ -542,7 +541,7 @@ export const processSection = ({ home = false } = {}) => home ? `
     <div class="shead">
       <p class="label">How a project runs</p>
       <div class="shead__main">
-        <h2 class="h2">Agreed in writing before anything is built</h2>
+        <h2 class="h2">From the first workflow review to measured results</h2>
       </div>
     </div>
     ${sequence(process.map(([n, title, body, get]) => ({ n, title, body, get })), 'seq--road')}

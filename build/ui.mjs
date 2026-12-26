@@ -214,8 +214,8 @@ export const footer = (current = '') => `
       </div>
       <div class="ftr__act">
         <div class="btn-row">
-          ${btn(site.footerCta.button, '/contact', 'primary', { avatar: true })}
-          ${site.booking ? btn('Book a quick call', '/book', 'ghost', { icon: 'calendar' }) : ''}
+          ${startBtn('primary')}
+          ${site.booking ? btn(site.footerCta.button, '/contact#message', 'ghost') : ''}
           ${waBtn('ghost')}
           ${telBtn('ghost')}
         </div>

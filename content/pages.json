@@ -1,18 +1,18 @@
 {
   "seo": {
     "/": {
-      "title": "AI Automation Agency & Custom AI Agents | Ostendic",
-      "description": "Ostendic builds AI agents and workflow automations for businesses. Answer enquiries, book appointments and keep your CRM up to date.",
+      "title": "AI Consulting & Custom Workflow Automation | Ostendic",
+      "description": "Ostendic maps and automates one recurring process across your tools, then measures staff time, turnaround and errors after launch. Book a 20-minute workflow review.",
       "ogImage": "",
       "noindex": false,
-      "ogTitle": "Ostendic | AI Automation & Intelligent Business Solutions",
-      "ogDescription": "Automate repetitive work, integrate intelligent AI agents, and simplify business operations with practical AI solutions.",
-      "twitterTitle": "Ostendic | AI Automation & Intelligent Business Solutions",
-      "twitterDescription": "Automate repetitive work, integrate intelligent AI agents, and simplify business operations with practical AI solutions."
+      "ogTitle": "AI Consulting & Custom Workflow Automation | Ostendic",
+      "ogDescription": "Ostendic maps and automates one recurring process across your tools, then measures staff time, turnaround and errors after launch. Book a 20-minute workflow review.",
+      "twitterTitle": "AI Consulting & Custom Workflow Automation | Ostendic",
+      "twitterDescription": "Ostendic maps and automates one recurring process across your tools, then measures staff time, turnaround and errors after launch. Book a 20-minute workflow review."
     },
     "/services": {
-      "title": "AI, Workflow Automation & Web Development | Ostendic",
-      "description": "Compare AI automation, custom AI agents, workflow automation, consulting and web development. Choose a service based on the work slowing your team down.",
+      "title": "AI Consulting & Workflow Automation Services | Ostendic",
+      "description": "Find the manual steps worth removing. Ostendic maps your workflow, connects your systems, tests exceptions and measures the results with your team.",
       "ogImage": "",
       "noindex": false
     },
@@ -29,14 +29,14 @@
       "noindex": false
     },
     "/services/workflow-automation": {
-      "title": "Workflow Automation Services for CRM & Email | Ostendic",
-      "description": "Connect forms, email, spreadsheets and your CRM. Our workflow automations assign leads, sync records and alert your team when a step fails.",
+      "title": "Custom End-to-End Workflow Automation | Ostendic",
+      "description": "Automate a business process from the first request to the final record. Connect your existing tools, route approvals and measure manual time saved.",
       "ogImage": "",
       "noindex": false
     },
     "/services/ai-consulting": {
-      "title": "AI Consulting for Businesses | Ostendic",
-      "description": "Practical AI consulting: we find where AI saves your team time, compare the tools and give you a clear, prioritised roadmap to act on.",
+      "title": "AI Consulting & Workflow Assessment | Ostendic",
+      "description": "Identify where manual work costs the most time, estimate the benefit of automation and get a written plan covering costs, risks and acceptance tests.",
       "ogImage": "",
       "noindex": false
     },
@@ -47,14 +47,14 @@
       "noindex": false
     },
     "/work": {
-      "title": "Our Work: Websites & AI Builds | Ostendic",
-      "description": "Websites, demos and AI builds by Ostendic, each clearly labelled as a client project, a demo or a sample, so you know what you’re looking at.",
+      "title": "Workflow Automation Projects & Demos | Ostendic",
+      "description": "Explore client work and in-house prototypes, including how Ostendic handles human review in a marketing workflow.",
       "ogImage": "",
       "noindex": false
     },
     "/about": {
-      "title": "About Ostendic | AI Automation & Web Development",
-      "description": "Ostendic is a founder-led studio building AI automations, AI agents and websites for businesses in India and abroad. Meet the founder.",
+      "title": "About Ostendic | AI & Workflow Automation",
+      "description": "Meet the founder of Ostendic and see how we scope, build and measure custom workflow automation for teams in India and abroad.",
       "ogImage": "",
       "noindex": false
     },
@@ -65,14 +65,14 @@
       "noindex": false
     },
     "/contact": {
-      "title": "Contact Ostendic | Discuss Your Workflow",
-      "description": "Tell Ostendic which repetitive tasks are taking your team’s time. Enquire about AI automation, AI agents, AI consulting or website development.",
+      "title": "Discuss Your Workflow | Ostendic",
+      "description": "Tell us how a request moves through your tools, how often it happens and what slows your team down. Request a workflow review by message or book a call.",
       "ogImage": "",
       "noindex": false
     },
     "/book": {
-      "title": "Book a Call About AI or Web Development | Ostendic",
-      "description": "Book a short call with Harsh Dubey of Ostendic about a workflow you would like to automate, an AI agent idea, AI integration or a new website.",
+      "title": "Book a 20-Minute Workflow Review | Ostendic",
+      "description": "Walk through one recurring process with Ostendic. Identify which steps to automate first, where human review matters and how to measure the result.",
       "ogImage": "",
       "noindex": false
     },
@@ -90,12 +90,12 @@
     }
   },
   "services": {
-    "label": "Services",
-    "heading": "AI Automation, AI Agents and Websites That Work for You",
-    "lead": "Pick where you want to start. Automate the repetitive work, put an AI agent on your enquiries, connect your tools, find where AI fits, or get a website that actually brings in business.",
-    "aiHeading": "Four ways AI can take work off your plate",
-    "webHeading": "And a website that brings in the work",
-    "matcherHeading": "Not sure where to start? Start with the problem.",
+    "label": "AI & workflow automation services",
+    "heading": "Which workflow would you like to automate?",
+    "lead": "Tell us about a process your team repeats. We’ll map each handoff, agree on what a good result looks like and quote a fixed fee for the build.",
+    "aiHeading": "What we can build into your workflow",
+    "webHeading": "Websites that feed into your workflow",
+    "matcherHeading": "Where does the work slow down?",
     "matcher": [
       {
         "problem": "We answer the same enquiries all day",
@@ -121,7 +121,7 @@
     "faq": [
       {
         "q": "Which service should I start with?",
-        "a": "Start with the task that costs you the most time or the most missed business. If that’s enquiries, an AI agent or AI automation usually comes first. If you’re not sure, a short consulting call will map it out."
+        "a": "Show us a recent example with sensitive details removed. In a 20-minute workflow review we’ll recommend where to start and what to measure. You can come to us before you’ve chosen any software."
       },
       {
         "q": "Can I combine more than one service?",
@@ -133,42 +133,46 @@
       },
       {
         "q": "How is the price worked out?",
-        "a": "Every project is scoped and priced in writing before any work starts, based on what it needs to do. You know the cost, and what’s included, up front."
+        "a": "We give you a fixed price once we’ve agreed which steps, systems and exceptions the build covers. You’ll see subscriptions, AI usage and optional support costs separately. If a complex process needs a paid assessment, we’ll agree the fee first."
       },
       {
         "q": "Do you work with businesses outside India?",
         "a": "Yes. We work remotely with businesses in India and abroad, by video call, email and WhatsApp."
+      },
+      {
+        "q": "How will we know the automation worked?",
+        "a": "Before the build we measure hands-on time per case, turnaround and errors. After launch we repeat the comparison on similar cases, including time spent reviewing and correcting the output. You get a written comparison."
       }
     ]
   },
   "work": {
     "label": "Work",
-    "heading": "What we’ve built, and what it does",
-    "selectedHeading": "Client work, and products we built ourselves",
-    "noteTitle": "About client work",
-    "noteText": "Client projects are shown here only with the client’s agreement, and with an exact description of what Ostendic did. We don’t publish client results or figures we can’t verify."
+    "heading": "Client projects and automation demos",
+    "selectedHeading": "Client work and in-house demos",
+    "noteTitle": "How we report results",
+    "noteText": "We publish client work with permission. When we report a time saving, we explain what we measured and how we counted reviews and corrections."
   },
   "about": {
-    "heading": "Practical AI for businesses that want to work smarter.",
-    "lead": "Ostendic builds AI automations, AI agents and websites that take repetitive work off your team and turn more enquiries into customers.",
+    "heading": "We start with the work your team does by hand.",
+    "lead": "Ostendic is a founder-led AI and workflow automation consultancy. We help teams spend fewer hours on recurring work and measure the difference after launch.",
     "body": [
-      "Good businesses lose hours every week to work a computer could do: answering the same questions, chasing leads, copying details from one tool into another. We build automations and AI agents around how you already work, and websites that make it easy for customers to say yes.",
-      "We’re founder-led and small by design. You talk to the person building your system, every project is scoped and priced in writing, and you end up with something your team can actually run."
+      "When you show us how a request moves from your inbox to a finished quote, order or report, we look for the steps that take the most effort. Sometimes the simplest fix is a change to a tool you already pay for.",
+      "You work directly with the person who maps, builds and tests the workflow. We agree on scope, costs, approval rules and the results to check before work begins."
     ],
     "approachLabel": "How we work",
     "approachHeading": "Four things we hold to on every project",
     "approach": [
       {
         "title": "Start with the business problem",
-        "text": "Before we talk about tools, we want to know what’s slowing you down and what a good result looks like for you."
+        "text": "We look at a sample of recent work and count staff time, delays and corrections. Those figures give us a baseline for the results review."
       },
       {
         "title": "Say what it costs before starting",
         "text": "You get the scope and the price in writing before any work starts, including what isn’t included."
       },
       {
-        "title": "Build what you can keep running",
-        "text": "We pick tools your team can live with after launch, and hand over everything you need to run them."
+        "title": "Make results visible",
+        "text": "We leave your team with operating notes and a comparison of hands-on time, completion and errors before and after launch."
       },
       {
         "title": "Keep people in the loop",
@@ -179,42 +183,42 @@
     "servicesHeading": "What we do",
     "clients": {
       "label": "Who we build for",
-      "heading": "Built for businesses where every enquiry is worth a lot.",
-      "note": "The sectors we design for. Photos are illustrative, not Ostendic clients.",
+      "heading": "Examples of work we can automate",
+      "note": "",
       "items": [
         {
           "label": "Hospitals & clinics",
-          "photo": "sector-health"
+          "example": "Route appointment requests to reception and flag bookings that need a callback."
         },
         {
           "label": "Hotels & hospitality",
-          "photo": "sector-hospitality"
+          "example": "Check event dates against availability and prepare a proposal for the events team."
         },
         {
           "label": "Real estate developers",
-          "photo": "sector-realestate"
+          "example": "Assign viewing requests, confirm visits and update the sales record."
         },
         {
           "label": "Manufacturers",
-          "photo": "sector-manufacturing"
+          "example": "Match incoming parts lists to a catalogue and prepare quotes for approval."
         },
         {
           "label": "Professional firms",
-          "photo": "sector-professional"
+          "example": "Collect missing documents before a case reaches a consultant."
         },
         {
           "label": "Scale-ups & D2C brands",
-          "photo": "sector-scaleups"
+          "example": "Check order details, flag fulfilment issues and send approved dispatch updates."
         }
       ]
     }
   },
   "contact": {
-    "heading": "Tell us what’s taking your team’s time."
+    "heading": "Walk us through one recurring task."
   },
   "book": {
-    "heading": "Book a quick call",
-    "lead": "A short call about the work you’d like to automate, an AI idea or a website, and the sensible next step. Harsh replies to emails within one business day."
+    "heading": "Book a 20-minute workflow review",
+    "lead": "Bring one recent example with sensitive details removed. We’ll look at what takes the most time, which decisions need a person and what to measure first."
   },
   "blog": {
     "heading": "Plain talk about AI automation, AI agents and websites."

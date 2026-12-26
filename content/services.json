@@ -155,10 +155,14 @@
       {
         "q": "How long does it take to automate a workflow?",
         "a": "It depends on the number of steps and tools involved. One well-defined workflow is a much smaller project than a process that spans several systems. We give you a timeline in the written scope once we have mapped the work."
+      },
+      {
+        "q": "What’s included in the quote?",
+        "a": "You get a fixed fee for the agreed work, implementation dates and acceptance tests. We list recurring software and usage costs and any optional support separately. Before launch we test what happens when a step fails and who takes over."
       }
     ],
     "visual": {
-      "lead": "Our AI automations read incoming messages, extract details for your CRM and draft follow-ups. You decide which replies need approval.",
+      "lead": "AI reads requests, extracts details and drafts replies. Your team checks uncertain cases. We track handling time and corrections after launch.",
       "before": {
         "title": "Today",
         "mock": "inbox-messy",
@@ -217,8 +221,8 @@
       },
       "steps": [
         {
-          "title": "Map",
-          "text": "We find where your time goes."
+          "title": "Measure",
+          "text": "Count review time, manual entry and corrections on a sample of requests."
         },
         {
           "title": "Design",
@@ -229,8 +233,8 @@
           "text": "Connected to your tools, tested on real cases."
         },
         {
-          "title": "Launch & tune",
-          "text": "Live, documented and adjusted as you use it."
+          "title": "Compare results",
+          "text": "Check time per case, completion and corrections with your team after launch."
         }
       ],
       "promises": [
@@ -400,6 +404,10 @@
       {
         "q": "What happens if the agent gets something wrong?",
         "a": "Because sensitive actions wait for approval, most mistakes are caught before they reach a customer. Every action is logged, so an error can be traced and the agent’s instructions or limits adjusted. We test on real past cases before launch to find weak spots early."
+      },
+      {
+        "q": "What’s included in the quote?",
+        "a": "You get a fixed fee for the agreed work, implementation dates and acceptance tests. We list recurring software and usage costs and any optional support separately. Before launch we test what happens when a step fails and who takes over."
       }
     ],
     "visual": {
@@ -464,8 +472,8 @@
           "text": "Only the access it needs, tested on real cases."
         },
         {
-          "title": "Monitor",
-          "text": "Every action logged, reviewed and improved."
+          "title": "Review handovers",
+          "text": "Compare staff time and unresolved requests, including repeat contacts."
         }
       ],
       "promises": [
@@ -486,9 +494,9 @@
   },
   "workflow-automation": {
     "title": "Workflow Automation",
-    "heading": "Workflow Automation {That Connects Your Tools.}",
+    "heading": "Automate one workflow {from start to finish.}",
     "short": "Workflow automation",
-    "summary": "We map your business processes, connect the tools involved and automate the repetitive, rule-based steps, with error handling and monitoring so you can rely on the result.",
+    "summary": "We connect the steps in one process across your inbox, CRM and spreadsheets, then check how staff time, turnaround and errors change.",
     "who": "Businesses where the same information is re-typed between forms, inboxes, CRMs, spreadsheets and accounting tools, or where tasks wait for someone to pass them on.",
     "problem": "Most businesses run on several tools that don’t talk to each other. People bridge the gaps by copying, pasting and reminding each other, and details get missed or entered twice.",
     "build": [
@@ -577,6 +585,17 @@
         "paragraphs": [
           "We connect tools through their official APIs and integrations, and check that your software supports what the workflow needs before proposing anything. Where a workflow relies on a paid platform, we tell you the running cost up front."
         ]
+      },
+      {
+        "heading": "From emailed parts list to approved quote",
+        "paragraphs": [
+          "Suppose a distributor gets a parts list by email. AI reads each line, then the workflow looks up catalogue matches and current prices. A salesperson checks uncertain matches and signs off. The workflow sends the approved quote, saves the record and updates the CRM."
+        ],
+        "points": [
+          "Record the minutes spent reviewing and correcting each quote.",
+          "Check that duplicate requests never produce a second email.",
+          "Compare turnaround and corrections on similar parts lists after launch."
+        ]
       }
     ],
     "faq": [
@@ -599,10 +618,18 @@
       {
         "q": "Can you improve workflows we already have?",
         "a": "Yes. We can review existing automations, fix fragile steps, add error handling and monitoring, or rebuild them where that is simpler."
+      },
+      {
+        "q": "Can you cut manual work by 90%?",
+        "a": "For a 30-minute process, a 90% reduction leaves three minutes of staff time per case. That includes approvals, exceptions and corrections. We assess whether that target is realistic for your case mix, agree a target in writing and compare it with actual results after launch."
+      },
+      {
+        "q": "What’s included in the quote?",
+        "a": "You get a fixed fee for the agreed work, implementation dates and acceptance tests. We list recurring software and usage costs and any optional support separately. Before launch we test what happens when a step fails and who takes over."
       }
     ],
     "visual": {
-      "lead": "Our workflow automations turn a form submission into a CRM record, assign the lead and schedule a follow-up in your calendar.",
+      "lead": "We connect your tools, automate routine steps and route exceptions to your team. After launch, we measure time per case and check for errors.",
       "before": {
         "title": "Today",
         "mock": "sheet-manual",
@@ -661,20 +688,20 @@
       },
       "steps": [
         {
-          "title": "Map",
-          "text": "Your process, step by step, with the people who run it."
+          "title": "Measure",
+          "text": "Record hands-on time, turnaround and corrections for a sample of recent cases."
         },
         {
-          "title": "Design",
-          "text": "Triggers, rules and what happens when things go wrong."
+          "title": "Scope",
+          "text": "Agree the rules, approval steps, tests, fixed fee and recurring costs."
         },
         {
-          "title": "Build",
-          "text": "Your tools connected, with alerts and logs."
+          "title": "Build and test",
+          "text": "Connect the tools. Test duplicates, missing data, rejections and failed runs."
         },
         {
-          "title": "Hand over",
-          "text": "Tested, documented and monitored."
+          "title": "Review results",
+          "text": "Train staff and check time and quality against the original sample after launch."
         }
       ],
       "promises": [
@@ -710,9 +737,9 @@
   },
   "ai-consulting": {
     "title": "AI Consulting & Integration",
-    "heading": "Find Where AI Fits. {Make It Work for Your Business.}",
+    "heading": "Which workflow is {worth automating first?}",
     "short": "AI consulting",
-    "summary": "Practical AI consulting: we review how your business runs, identify where automation and AI can genuinely help, choose suitable tools and plan how they integrate with your existing systems.",
+    "summary": "We map the work, measure what it costs your team and compare the expected benefit with the cost of the build and the tools.",
     "who": "Owners and teams who want to use AI responsibly but aren’t sure which tasks it suits, which tools to trust or how it would fit with the software they already use.",
     "problem": "There is no shortage of AI tools, but little clarity on where they help, what they cost to run, what the risks are or how they connect to existing systems. Experiments stall, or tools are bought and never used.",
     "build": [
@@ -816,7 +843,7 @@
     "faq": [
       {
         "q": "What does an AI consulting engagement involve?",
-        "a": "A conversation about your goals, a review of the workflows and tools involved, and a written, prioritised roadmap. The scope and price are agreed in writing before we start."
+        "a": "Start with a 20-minute workflow review. Bring one example with private details removed. We’ll recommend a starting point and what to measure. If you need a detailed assessment, we agree the fee first and produce a written plan with costs, risks and priorities."
       },
       {
         "q": "Do we need data or technical staff in place first?",
@@ -833,10 +860,14 @@
       {
         "q": "Can you help put the roadmap into action?",
         "a": "Yes, for the parts we build: workflow automation, AI automation and custom AI agents. For anything else, the roadmap explains what to look for."
+      },
+      {
+        "q": "What’s included in the quote?",
+        "a": "You get a fixed fee for the agreed work, implementation dates and acceptance tests. We list recurring software and usage costs and any optional support separately. Before launch we test what happens when a step fails and who takes over."
       }
     ],
     "visual": {
-      "lead": "Not sure where AI fits in your business? We look at how you work, find the quick wins and give you a clear, prioritised plan.",
+      "lead": "Bring one recurring task. We’ll map the steps, check where people need to decide and estimate whether the time saved justifies the cost.",
       "before": {
         "title": "Today",
         "mock": "idea-cloud",
@@ -890,20 +921,20 @@
       ],
       "steps": [
         {
-          "title": "Talk",
-          "text": "Your goals, tools and where time goes."
+          "title": "Walk through",
+          "text": "Trace a recent case with the person who handled it."
         },
         {
-          "title": "Review",
-          "text": "The processes that cost you the most."
+          "title": "Measure",
+          "text": "Count staff time, delays and rework across a representative sample."
         },
         {
-          "title": "Shortlist",
-          "text": "Opportunities, with feasibility and risks."
+          "title": "Compare options",
+          "text": "Weigh tool costs and integration work against the hours you could recover."
         },
         {
-          "title": "Plan",
-          "text": "A written, prioritised roadmap. We can build it too."
+          "title": "Decide",
+          "text": "Get a written plan with costs, risks and a way to test the result."
         }
       ],
       "promises": [

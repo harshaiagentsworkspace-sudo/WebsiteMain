@@ -267,18 +267,21 @@ export const readVersion = async (name, id) => {
 /* ---------- repository files (media library) ---------- */
 const IMG = /\.(png|jpe?g|webp|avif|gif|svg)$/i;
 export const MEDIA_DIRS = ['media/', 'assets/'];
+// The retired stock library is excluded from the deployed site.
+const retiredMedia = path => path.startsWith('media/stock/');
 export const listRepoImages = async () => {
   if (mode() === 'github') {
     const ref = ghOk(await gh(`git/ref/heads/${encodeURIComponent(branch())}`), 'reading the branch');
     const commit = ghOk(await gh(`git/commits/${ref.object.sha}`), 'reading the last commit');
     const tree = ghOk(await gh(`git/trees/${commit.tree.sha}?recursive=1`), 'listing files');
-    return tree.tree.filter(t => t.type === 'blob' && MEDIA_DIRS.some(d => t.path.startsWith(d)) && IMG.test(t.path))
+    return tree.tree.filter(t => t.type === 'blob' && !retiredMedia(t.path) && MEDIA_DIRS.some(d => t.path.startsWith(d)) && IMG.test(t.path))
       .map(t => ({ path: t.path, size: t.size }));
   }
   const out = [];
   const walk = async (dir) => {
     for (const e of await readdir(join(ROOT, dir), { withFileTypes: true }).catch(() => [])) {
       const rel = dir + e.name;
+      if (retiredMedia(rel + '/')) continue;
       if (e.isDirectory()) await walk(rel + '/');
       else if (IMG.test(e.name)) out.push({ path: rel, size: (await stat(join(ROOT, rel))).size, mtime: (await stat(join(ROOT, rel))).mtimeMs });
     }

@@ -17,8 +17,8 @@
       "author": "Harsh Dubey",
       "toc": true,
       "featuredImage": {
-        "src": "media/stock/blog-website.webp",
-        "alt": "A shop owner in front of his store, talking on his phone"
+        "src": "",
+        "alt": ""
       },
       "body": [
         {
@@ -175,7 +175,7 @@
         "noindex": false,
         "ogTitle": "",
         "ogDescription": "",
-        "ogImage": "media/stock/og-blog-website.jpg"
+        "ogImage": ""
       }
     },
     {
@@ -194,8 +194,8 @@
       "author": "Harsh Dubey",
       "toc": true,
       "featuredImage": {
-        "src": "media/stock/blog-visitors.webp",
-        "alt": "A woman frowning at her phone"
+        "src": "",
+        "alt": ""
       },
       "body": [
         {
@@ -352,7 +352,7 @@
         "noindex": false,
         "ogTitle": "",
         "ogDescription": "",
-        "ogImage": "media/stock/og-blog-visitors.jpg"
+        "ogImage": ""
       }
     },
     {
@@ -371,8 +371,8 @@
       "author": "Harsh Dubey",
       "toc": true,
       "featuredImage": {
-        "src": "media/stock/blog-workflow.webp",
-        "alt": "A woman taking notes at her laptop"
+        "src": "",
+        "alt": ""
       },
       "body": [
         {
@@ -565,7 +565,7 @@
         "noindex": false,
         "ogTitle": "",
         "ogDescription": "",
-        "ogImage": "media/stock/og-blog-workflow.jpg"
+        "ogImage": ""
       }
     },
     {

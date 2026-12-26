@@ -42,12 +42,6 @@ export const WORKFLOW_NAMES = {
   'order-to-invoice': 'Order to invoice',
   'weekly-report': 'Weekly AI report',
 };
-/* stock photos in media/stock/ that cards can show (sizes and crops: build/mockups.mjs) */
-export const STOCK_PHOTOS = ['home-local', 'home-growing', 'home-services', 'home-international',
-  'automation-hero', 'automation-today', 'automation-after', 'agents-hero', 'agents-today', 'agents-after',
-  'workflow-hero', 'workflow-today', 'workflow-after', 'consulting-hero', 'consulting-today', 'consulting-after',
-  'web-hero', 'web-today', 'web-after', 'about-problem', 'about-cost', 'about-running', 'about-loop', 'about-clinic', 'about-food',
-  'services-hero', 'sector-health', 'sector-hospitality', 'sector-realestate', 'sector-manufacturing', 'sector-professional', 'sector-scaleups'];
 /* product mockups drawn in build/mockups.mjs (keep in step) */
 export const MOCK_IDS = ['inbox-messy', 'inbox-handled', 'lead-card', 'email-draft', 'invoice-extract', 'tool-chain',
   'report-message', 'quote-tool', 'call-screen', 'chat-booking', 'missed-calls', 'task-checklist', 'agent-handoff',
@@ -81,7 +75,6 @@ const titled = (label, o = {}) => list(label, obj('Item', {
 
 const iconCards = (label, o = {}) => list(label, obj('Card', {
   title: text('Title', 80), text: area('Text', 400), icon: select('Icon', CARD_ICONS),
-  ...(o.photos ? { photo: select('Photo', ['', ...STOCK_PHOTOS], { ...opt, labels: { '': 'No photo' }, hint: 'A real photo shown at the top of the card (media/stock/).' }) } : {}),
 }), { itemTitle: 'title', ...o });
 const faqList = (label, o = {}) => list(label, obj('Question', { q: text('Question', 200), a: area('Answer', 1200) }), { max: 12, itemTitle: 'q', ...o });
 
@@ -160,7 +153,7 @@ export const SCHEMAS = {
     footerCta: obj('Footer invitation', {
       heading: text('Heading', 80),
       text: area('Text', 240, { hint: '{name} is replaced with the founder’s first name.' }),
-      button: text('Button label', 50, { hint: 'Goes to the contact form.' }),
+      button: text('Button label', 50, { hint: 'Opens the contact form alongside the workflow review button.' }),
     }),
   }),
 
@@ -169,12 +162,12 @@ export const SCHEMAS = {
       eyebrow: text('Eyebrow (small line above the headline)', 90, opt),
       headline: lines('Headline', { max: 3, itemMax: 80, hint: 'One line per row (up to 3). Put {curly braces} around words to set them in italics.' }),
       intro: area('Intro paragraph', 400),
-      primaryButton: text('First button label', 50, { hint: 'Goes to the AI Automation service page.' }),
-      secondaryButton: text('Second button label', 40, { hint: 'Goes to the enquiry form.' }),
+      primaryButton: text('First button label', 50, { hint: 'Opens the workflow review calendar, with the enquiry form as a fallback.' }),
+      secondaryButton: text('Second button label', 40, { hint: 'Jumps to the example workflows on the homepage.' }),
     }),
     problems: obj('Business problems', {
       heading: text('Heading', 100), intro: area('Intro', 300, opt),
-      items: iconCards('Problems', { min: 3, max: 8, photos: true }),
+      items: iconCards('Problems', { min: 3, max: 8 }),
     }),
     solutions: obj('AI automation solutions', {
       heading: text('Heading', 100), intro: area('Intro', 300, opt),
@@ -206,7 +199,7 @@ export const SCHEMAS = {
     }),
     audiences: obj('Who we help', {
       heading: text('Heading', 100),
-      items: iconCards('Groups', { min: 2, max: 6, photos: true }),
+      items: iconCards('Groups', { min: 2, max: 6 }),
     }),
     process: obj('How a project runs', {
       heading: text('Section heading', 80),
@@ -244,9 +237,9 @@ export const SCHEMAS = {
       approachLabel: text('Principles label', 40), approachHeading: text('Principles heading', 120),
       approach: titled('Principles', { min: 4, max: 4, fixed: true, hint: 'Four, one per icon.' }),
       servicesLabel: text('Services label', 40), servicesHeading: text('Services heading', 120),
-      clients: obj('“The businesses we build for” photos', {
-        label: text('Label', 40), heading: text('Heading', 120), note: text('Note under the photos', 160, opt),
-        items: list('Photos', obj('Photo', { label: text('Caption', 40), photo: select('Photo', STOCK_PHOTOS) }), { min: 3, max: 6, itemTitle: 'label' }),
+      clients: obj('Industries and workflow examples', {
+        label: text('Label', 40), heading: text('Heading', 120), note: text('Note under the examples', 160, opt),
+        items: list('Industries', obj('Industry', { label: text('Industry', 40), example: text('Example workflow', 180) }), { min: 3, max: 6, itemTitle: 'label' }),
       }, { optional: true }),
     }),
     contact: obj('/contact', { heading: text('Heading', 120) }),

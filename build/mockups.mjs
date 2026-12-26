@@ -210,8 +210,8 @@ export const MOCKS = {
       <div class="mk-site__nav"><b>Aranya <em>Estates</em></b><span>Projects</span><span>Amenities</span><span>About</span><span class="mk-site__btn">Book a visit</span></div>
       <div class="mk-site__hero"><div><small>3 &amp; 4 BHK residences · Baner, Pune</small><h4>Homes designed around the way you live.</h4>
         <div class="mk-btns"><span class="mk-btn mk-btn--pri">Book a site visit</span><span class="mk-btn">${i('chat')} WhatsApp us</span></div></div>
-        <div class="mk-site__img"><img src="/media/stock/sector-realestate.webp" alt="" width="1200" height="804" loading="lazy" decoding="async"></div></div>
-      <div class="mk-site__row">${['Floor plans', 'Amenities', 'Price list'].map((t, k) => `<span class="mk-site__tile mk-site__tile--${k}"><i></i>${t}</span>`).join('')}</div>
+      </div>
+      <div class="mk-site__row">${['Floor plans', 'Amenities', 'Price list'].map((t, k) => `<span class="mk-site__tile mk-site__tile--${k}">${t}</span>`).join('')}</div>
     </div></div>`,
 
   'site-old': () => `<div class="mk mk-win mk-browser mk-old"><div class="mk__bar"><span class="mk__dots"><i></i><i></i><i></i></span><span class="mk-url mk-url--bad">${i('x')}aranyaestates.com/index.html</span></div>
@@ -225,10 +225,9 @@ export const MOCKS = {
     </div></div>`,
 
   'site-phone': () => `<div class="mk mk-phone mk-mob"><div class="mk-mob__top"><b>Aranya <em>Estates</em></b><span class="mk-mob__menu"><i></i><i></i><i></i></span></div>
-    <div class="mk-mob__img"><img src="/media/stock/sector-realestate.webp" alt="" width="1200" height="804" loading="lazy" decoding="async"></div>
     <div class="mk-mob__body"><h4>Homes designed around you.</h4><p>3 &amp; 4 BHK residences in Baner, Pune.</p>
       <span class="mk-btn mk-btn--pri mk-btn--block">Book a site visit</span>
-      <div class="mk-mob__row">${[0, 1, 2].map(k => `<span class="mk-site__tile mk-site__tile--${k}"><i></i></span>`).join('')}</div></div>
+    </div>
     <div class="mk-mob__bar"><span>${i('phone')} Call</span><span class="mk-mob__wa">${i('chat')} WhatsApp</span></div></div>`,
 
   'site-form': () => card(`<b class="mk-h">Book a private site visit</b>
@@ -266,49 +265,7 @@ export const MOCKS = {
 export const MOCK_IDS = Object.keys(MOCKS);
 export const mock = (id) => (MOCKS[id] ? MOCKS[id]() : '');
 
-/* Stock photos (media/stock/, Unsplash License, sources in CREDITS.md):
-   a real person in the visitor's situation, with the mockups laid over
-   it. Indian business owners and settings, chosen per page: the hero
-   (the owner, or their customer), "Today" (the strain) and "After" (the
-   relief). [file, width, height, object-position] */
-const STOCK = {
-  'ai-automation': {
-    hero: ['automation-hero', 1400, 788, '30% 35%'], before: ['automation-today', 1400, 788, '45% 28%'], after: ['automation-after', 1200, 860, '50% 30%'] },
-  'ai-agent-development': {
-    hero: ['agents-hero', 1400, 934, '12% 30%'], before: ['agents-today', 1200, 800, '62% 35%'], after: ['agents-after', 1200, 800, '50% 55%'] },
-  'workflow-automation': {
-    hero: ['workflow-hero', 1200, 800, '42% 45%'], before: ['workflow-today', 1200, 800, '78% 40%'], after: ['workflow-after', 1400, 788, '25% 32%'] },
-  'web-development': {
-    before: ['web-today', 1200, 900, '40% 45%'], after: ['web-after', 1200, 800, '58% 40%'] },
-  'services': { hero: ['services-hero', 1200, 800, '74% 40%'] },
-  'ai-consulting': {
-    hero: ['consulting-hero', 1200, 654, '72% 45%'], before: ['consulting-today', 1200, 900, '45% 35%'], after: ['consulting-after', 1200, 800, '48% 35%'] },
-};
-const photo = ([f, w, h, pos], eager = false) => `<img src="/media/stock/${f}.webp" alt="" width="${w}" height="${h}" style="object-position:${pos}" decoding="async"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
-/* any stock photo by file name (homepage cards): sizes and crops from STOCK,
-   plus the photos used only on the homepage */
-const HOME_PHOTOS = {
-  'services-hero': ['services-hero', 1200, 800, '74% 40%'],
-  'sector-health': ['sector-health', 750, 1000, '50% 50%'], 'sector-hospitality': ['sector-hospitality', 1200, 800, '50% 40%'],
-  'sector-realestate': ['sector-realestate', 1200, 804, '50% 40%'], 'sector-manufacturing': ['sector-manufacturing', 1200, 900, '50% 45%'],
-  'sector-professional': ['sector-professional', 826, 1000, '50% 25%'], 'sector-scaleups': ['sector-scaleups', 1200, 676, '55% 40%'],
-  'contact-message': ['contact-message', 1200, 800, '50% 35%'],
-  'about-problem': ['about-problem', 1200, 800, '50% 40%'], 'about-cost': ['about-cost', 1200, 800, '62% 40%'],
-  'about-running': ['about-running', 1200, 800, '50% 45%'], 'about-loop': ['about-loop', 1200, 800, '68% 40%'],
-  'about-clinic': ['about-clinic', 900, 600, '50% 30%'], 'about-food': ['about-food', 900, 600, '62% 35%'],
-  'home-local': ['home-local', 600, 900, '50% 45%'], 'home-growing': ['home-growing', 900, 600, '50% 45%'],
-  'home-services': ['home-services', 900, 600, '50% 35%'], 'home-international': ['home-international', 1200, 900, '70% 30%'],
-};
-const PHOTO_BY_FILE = { ...HOME_PHOTOS, ...Object.fromEntries(Object.values(STOCK).flatMap(s => Object.values(s)).map(p => [p[0], p])) };
-export const stockImg = (file) => PHOTO_BY_FILE[file] ? photo(PHOTO_BY_FILE[file]) : '';
-/* a notification card on its own (service cards on /services) */
-export const toastCard = ([ic, t, s, k]) => toast(ic, t, s, k);
-
-/* the photo strip above a before/after mockup; k = 'before' | 'after' */
-export const sidePhoto = (slug, k) => STOCK[slug] && STOCK[slug][k] ? `<div class="ba__photo">${photo(STOCK[slug][k])}</div>` : '';
-
-/* Hero scenes: a photo, one main mockup over its corner and notifications
-   floating on top. Without a photo, the mockup sits on a dot-grid card. */
+/* Hero scenes pair the main example with its activity notifications. */
 export const HERO_SCENES = {
   'ai-automation': { main: 'enquiry-timeline', toasts: [['spark', 'New lead qualified', 'Neha Joshi · Hot lead'], ['mail', 'Reply drafted', 'Waiting for your approval', 'ai']] },
   'ai-agent-development': { main: 'chat-booking', toasts: [['calendar', 'Appointment booked', 'Tue 10:30 · confirmation sent'], ['bell', 'Summary sent', 'To the clinic owner', 'ai']] },
@@ -322,9 +279,7 @@ export const HERO_SCENES = {
 export const heroScene = (slug) => {
   const h = HERO_SCENES[slug];
   if (!h) return '';
-  const ph = STOCK[slug] && STOCK[slug].hero;
-  return `<div class="mk-scene mk-scene--${slug}${ph ? ' mk-scene--photo' : ''}" aria-hidden="true">
-    ${ph ? `<div class="mk-scene__photo">${photo(ph, true)}</div>` : ''}
+  return `<div class="mk-scene mk-scene--${slug}" aria-hidden="true">
     <div class="mk-scene__main">${mock(h.main)}</div>
     ${h.device ? `<div class="mk-scene__device">${mock(h.device)}</div>` : ''}
     ${h.toasts.map(([ic, t, s, k], n) => `<div class="mk-scene__toast mk-scene__toast--${n}" style="--n:${n}">${toast(ic, t, s, k)}</div>`).join('')}
